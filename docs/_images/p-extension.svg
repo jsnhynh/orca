@@ -1,0 +1,70 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1760 680" width="1760" height="680" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 z" fill="context-stroke" stroke="context-stroke"/></marker></defs>
+<rect width="1760" height="680" fill="#ffffff"/>
+<text x="30" y="40" font-size="22" font-weight="bold" fill="#000">P extension: packed SIMD in the multiply and divide unit</text>
+<rect x="600" y="56.0" width="360" height="584.0" rx="18" fill="#f5f5f5" fill-opacity="0.6" stroke="#666" stroke-opacity="0.45"/>
+<text x="780.0" y="74.0" font-size="13" font-weight="bold" text-anchor="middle" fill="#333">Two stages, side by side</text>
+<path d="M160,200 L160,240" fill="none" stroke="#d79b00" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M160,320 L160,360" fill="none" stroke="#82b366" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M280,420 L360,420" fill="none" stroke="#666666" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M520,420 L572,420" fill="none" stroke="#6c8ebf" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M580,150 L640,150" fill="none" stroke="#666666" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M580,280 L640,280" fill="none" stroke="#666666" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M580,420 L640,420" fill="none" stroke="#666666" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M580,540 L640,540" fill="none" stroke="#666666" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M920,140 L980,140 L980,260 L1040,260" fill="none" stroke="#6c8ebf" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M920,280 L1040,280" fill="none" stroke="#6c8ebf" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M920,420 L980,420 L980,312 L1040,312" fill="none" stroke="#6c8ebf" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M920,560 L1040,560" fill="none" stroke="#6c8ebf" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M1280,280 L1320,280 L1320,380 L1360,380" fill="none" stroke="#6c8ebf" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M1280,560 L1320,560 L1320,460 L1360,460" fill="none" stroke="#6c8ebf" stroke-width="1.2" marker-end="url(#a)"/>
+<path d="M1560,420 L1600,420" fill="none" stroke="#6c8ebf" stroke-width="1.2" marker-end="url(#a)"/>
+<text x="160" y="223" font-size="10" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">uops</text>
+<text x="160" y="223" font-size="10" text-anchor="middle" fill="#666">uops</text>
+<rect x="40" y="80" width="240" height="120" rx="14.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<text x="160.0" y="129" font-size="12" font-weight="bold" text-anchor="middle" fill="#000">Decode</text>
+<text x="160.0" y="144" font-size="11" text-anchor="middle" fill="#000">generated P table</text>
+<text x="160.0" y="159" font-size="11" text-anchor="middle" fill="#000">crack register: 1 to 3 uops</text>
+<rect x="40" y="240" width="240" height="80" rx="12.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="160.0" y="276" font-size="12" font-weight="bold" text-anchor="middle" fill="#000">Scheduler</text>
+<text x="160.0" y="292" font-size="11" text-anchor="middle" fill="#000">port 3, oldest ready</text>
+<rect x="40" y="360" width="240" height="120" rx="14.0" fill="#f5f5f5" stroke="#666666" stroke-width="1"/>
+<text x="160.0" y="409" font-size="12" font-weight="bold" text-anchor="middle" fill="#000">Register read</text>
+<text x="160.0" y="424" font-size="11" text-anchor="middle" fill="#000">rs1, rs2, third source</text>
+<text x="160.0" y="439" font-size="11" text-anchor="middle" fill="#000">(no forwarding for it)</text>
+<rect x="360" y="360" width="160" height="120" rx="14.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="440.0" y="416" font-size="12" font-weight="bold" text-anchor="middle" fill="#000">Input register</text>
+<text x="440.0" y="432" font-size="11" text-anchor="middle" fill="#000">control word, picks</text>
+<rect x="572.0" y="100.0" width="8.0" height="480" rx="1.2" fill="#f5f5f5" stroke="#666666" stroke-width="1"/>
+<text x="576.0" y="344" font-size="12" text-anchor="middle" fill="#000"> </text>
+<rect x="640" y="80" width="280" height="120" rx="14.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="780.0" y="129" font-size="12" font-weight="bold" text-anchor="middle" fill="#000">p_lanes</text>
+<text x="780.0" y="144" font-size="11" text-anchor="middle" fill="#000">class A: lane adds, saturate,</text>
+<text x="780.0" y="159" font-size="11" text-anchor="middle" fill="#000">average, shift, clamp</text>
+<rect x="640" y="220.0" width="280" height="120" rx="14.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="780.0" y="269" font-size="12" font-weight="bold" text-anchor="middle" fill="#000">p_mul</text>
+<text x="780.0" y="284" font-size="11" text-anchor="middle" fill="#000">class B: 17 x 17 and 9 x 9</text>
+<text x="780.0" y="299" font-size="11" text-anchor="middle" fill="#000">lane products, dot sums</text>
+<rect x="640" y="360" width="280" height="120" rx="14.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="780.0" y="409" font-size="12" font-weight="bold" text-anchor="middle" fill="#000">p_wide</text>
+<text x="780.0" y="424" font-size="11" text-anchor="middle" fill="#000">C and D: bit select, funnel,</text>
+<text x="780.0" y="439" font-size="11" text-anchor="middle" fill="#000">widen, zip, narrow</text>
+<rect x="640" y="500.0" width="280" height="120" rx="14.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="780.0" y="556" font-size="12" font-weight="bold" text-anchor="middle" fill="#000">33 x 33 multiplier</text>
+<text x="780.0" y="572" font-size="11" text-anchor="middle" fill="#000">M and the 32-bit P multiplies</text>
+<rect x="1040" y="220.0" width="240" height="120" rx="14.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="1160.0" y="276" font-size="12" font-weight="bold" text-anchor="middle" fill="#000">Packed result</text>
+<text x="1160.0" y="292" font-size="11" text-anchor="middle" fill="#000">OR of the P units</text>
+<rect x="1040" y="500.0" width="240" height="120" rx="14.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="1160.0" y="556" font-size="12" font-weight="bold" text-anchor="middle" fill="#000">Product window</text>
+<text x="1160.0" y="572" font-size="11" text-anchor="middle" fill="#000">low, high, Q15, Q31</text>
+<rect x="1360" y="340.0" width="200" height="160" rx="14.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="1460.0" y="394" font-size="12" font-weight="bold" text-anchor="middle" fill="#000">Output stage</text>
+<text x="1460.0" y="409" font-size="11" text-anchor="middle" fill="#000">+ third source</text>
+<text x="1460.0" y="424" font-size="11" text-anchor="middle" fill="#000">(accumulate)</text>
+<text x="1460.0" y="439" font-size="11" text-anchor="middle" fill="#000">+ low-word carry</text>
+<text x="1460.0" y="454" font-size="11" text-anchor="middle" fill="#000">(64-bit)</text>
+<rect x="1600" y="380.0" width="140.0" height="80" rx="12.0" fill="#f5f5f5" stroke="#666666" stroke-width="1"/>
+<text x="1670.0" y="416" font-size="12" font-weight="bold" text-anchor="middle" fill="#000">Result register</text>
+<text x="1670.0" y="432" font-size="11" text-anchor="middle" fill="#000">to the CDB</text>
+<text x="30" y="664" font-size="10" fill="#333">Every P uop takes the multiply&#x27;s four cycles, and port 3 issues one a cycle. The P units give 0 for an operation that is not theirs, so their results are ORed. A uop that saturated sets its ROB entry&#x27;s vxsat bit.</text></svg>
