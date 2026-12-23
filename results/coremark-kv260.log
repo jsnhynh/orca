@@ -1,0 +1,17 @@
+2K performance run parameters for coremark.
+CoreMark Size    : 666
+Total ticks      : 36249006
+Total time (secs): 11
+Iterations/Sec   : 1363
+Iterations       : 15000
+Compiler version : GCC 15.2.0
+Compiler flags   : -O3 -march=rv32im_zba_zbb_zicsr_zifencei -mabi=ilp32 -ffreestanding -nostdlib -nostartfiles  -msmall-data-limit=0 -fdata-sections -ffunction-sections -fno-builtin -fno-tree-loop-distribute-patterns -finline-limit=600 -funroll-all-loops -falign-labels=8
+Memory location  : STATIC
+seedcrc          : 0xe9f5
+[0]crclist       : 0xe714
+[0]crcmatrix     : 0x1fd7
+[0]crcstate      : 0x8e3a
+[0]crcfinal      : 0x65c5
+Correct operation validated. See README.md for run and reporting rules.
+ORCA_COMPARE cycles=2319936411 instret=3713018583 iterations=15000 failed=0
+run=1 mailbox=0x00000000 status=0x2 cycles=2337593686 instructions=3715226053

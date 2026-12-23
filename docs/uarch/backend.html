@@ -1,0 +1,705 @@
+<!doctype html>
+<html class="no-js" lang="en" data-content_root="../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Load Store Unit" href="lsu.html"><link rel="prev" title="Frontend" href="frontend.html">
+
+    <!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 -->
+        <title>Backend - ORCA</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../_static/orca.css?v=4ed7d81a" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  --color-brand-primary: #3973DA;
+  --color-brand-content: #3973DA;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #5aa9f0;
+  --color-brand-content: #5aa9f0;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #5aa9f0;
+  --color-brand-content: #5aa9f0;
+  
+      }
+    }
+  }
+</style></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../index.html"><div class="brand">ORCA</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+  
+  <span class="sidebar-brand-text">ORCA</span>
+  
+</a><form class="sidebar-search-container" method="get" action="../search.html" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <p class="caption" role="heading"><span class="caption-text">Overview</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../index.html">Overview</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Microarchitecture</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="isa.html">ISA and Traps</a></li>
+<li class="toctree-l1"><a class="reference internal" href="frontend.html">Frontend</a></li>
+<li class="toctree-l1 current current-page"><a class="current reference internal" href="#">Backend</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lsu.html">Load Store Unit</a></li>
+<li class="toctree-l1"><a class="reference internal" href="m-extension.html">M Extension</a></li>
+<li class="toctree-l1"><a class="reference internal" href="a-extension.html">A Extension</a></li>
+<li class="toctree-l1"><a class="reference internal" href="p-extension.html">P Extension</a></li>
+<li class="toctree-l1"><a class="reference internal" href="memory.html">Memory</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Verification</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../verification/index.html">Verification</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Bring-Up</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../bringup/fpga.html">FPGA Bring-Up</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../bringup/linux.html">Linux Bring-Up</a></li>
+</ul>
+
+</div>
+</div>
+
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="backend">
+<h1>Backend<a class="headerlink" href="#backend" title="Link to this heading">¶</a></h1>
+<p>The backend is the out-of-order part. It gets decoded ops in program order, runs each one as soon as its inputs are ready, and retires them in program order again. To <strong>retire</strong>, or commit, is to leave the core for good: from then on the result is permanent. Until then an op is <strong>speculative</strong>, since a wrong branch guess or a fault can still <strong>flush</strong> it, which means throw it away. The RTL is in <code class="docutils literal notranslate"><span class="pre">rtl/cpu/3-rename/</span></code> through <code class="docutils literal notranslate"><span class="pre">8-commit/</span></code>. Loads and stores continue on the <a class="reference internal" href="lsu.html"><span class="std std-doc">load store unit</span></a> page.</p>
+<section id="rename">
+<h2>Rename<a class="headerlink" href="#rename" title="Link to this heading">¶</a></h2>
+<p>Look at this code:</p>
+<div class="highlight-text notranslate"><div class="highlight"><pre><span></span>add  x5, x6, x7
+sw   x5, 0(x8)
+add  x5, x9, x10        # uses x5 again, for something else
+</pre></div>
+</div>
+<p>The second <code class="docutils literal notranslate"><span class="pre">add</span></code> has nothing to do with the first, but it can’t write <code class="docutils literal notranslate"><span class="pre">x5</span></code> until the <code class="docutils literal notranslate"><span class="pre">sw</span></code> has read it. The problem is only the name. So the core has 64 <strong>physical registers</strong> (<code class="docutils literal notranslate"><span class="pre">p0</span></code> to <code class="docutils literal notranslate"><span class="pre">p63</span></code>) behind the 32 names the program sees, and every op that writes a register gets a new one. Now the two <code class="docutils literal notranslate"><span class="pre">add</span></code>s write different places and can run in any order.</p>
+<a class="reference internal image-reference" href="../_images/rename.svg"><img alt="renaming one instruction" src="../_images/rename.svg" style="width: 100%;" />
+</a>
+<ul class="simple">
+<li><p><strong>The RAT</strong> (register alias table) says which physical register holds each name right now. There are two: the <strong>speculative</strong> one is updated as ops are renamed, and the <strong>committed</strong> one only when they retire.</p></li>
+<li><p><strong>The free list</strong> is a queue of physical registers nobody is using.</p></li>
+<li><p><strong>At commit</strong> the old register behind the name goes back on the free list. Every op that could read it is older, so it has retired too.</p></li>
+<li><p><strong>After a flush</strong> the core goes back to the committed RAT, and the wrong ops’ registers are free again.</p></li>
+</ul>
+<a class="reference internal image-reference" href="../_images/rename-circuit.svg"><img alt="rename circuit for two ops a cycle" src="../_images/rename-circuit.svg" style="width: 100%;" />
+</a>
+<p>Two ops are renamed in the same cycle, so the second one may need a register the first one is only now getting. The map doesn’t have it yet, so a compare catches that case and takes op 0’s new register straight from the free list.</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Storage</p></th>
+<th class="head"><p>Size</p></th>
+<th class="head"><p>What it holds</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>speculative RAT</p></td>
+<td><p>33 x 6 bits</p></td>
+<td><p>newest physical register for each name; the 33rd is a hidden temporary for <a class="reference internal" href="p-extension.html#decode"><span class="std std-ref">P</span></a></p></td>
+</tr>
+<tr class="row-odd"><td><p>updated bits</p></td>
+<td><p>33 x 1 bit</p></td>
+<td><p>has this name been written since the last flush; if not, read the committed RAT</p></td>
+</tr>
+<tr class="row-even"><td><p>committed RAT</p></td>
+<td><p>33 x 6 bits</p></td>
+<td><p>physical register for each name, retired ops only</p></td>
+</tr>
+<tr class="row-odd"><td><p>free list</p></td>
+<td><p>64 x 6 bits</p></td>
+<td><p>registers to hand out</p></td>
+</tr>
+<tr class="row-even"><td><p>busy bits</p></td>
+<td><p>64 x 1 bit</p></td>
+<td><p>the value hasn’t been computed yet</p></td>
+</tr>
+<tr class="row-odd"><td><p>owner record, one for each ROB ID</p></td>
+<td><p>32 x 19 bits</p></td>
+<td><p>writes a register (1), its name (6), new physical register (6), old one (6)</p></td>
+</tr>
+<tr class="row-even"><td><p>physical registers</p></td>
+<td><p>64 x 32 bits</p></td>
+<td><p>the values: nine read ports, two write ports</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Why updated bits.</strong> The RATs are LUT RAM, which can’t be copied in one cycle. Clearing 33 bits can, and it has the same effect.</p>
+<p><strong>Why 64.</strong> 32 always hold the committed values, which leaves 32 for ops in flight, the same as the ROB.</p>
+</section>
+<section id="dispatch">
+<h2>Dispatch<a class="headerlink" href="#dispatch" title="Link to this heading">¶</a></h2>
+<p>In the same cycle as rename, each op is written where it will wait: the ROB, the scheduler, and for loads and stores also the <a class="reference internal" href="lsu.html"><span class="std std-doc">load or store queue</span></a>. Two ops go in together or both wait. An op that already has a fault only gets a ROB entry, since it will never run.</p>
+<a class="reference internal image-reference" href="../_images/dispatch-circuit.svg"><img alt="dispatch writes every queue in one cycle" src="../_images/dispatch-circuit.svg" style="width: 100%;" />
+</a>
+<p>Each queue has two write ports. The first one takes op 0, or op 1 if op 0 doesn’t belong there. The second one only ever takes op 1, so it needs no mux and isn’t drawn.</p>
+</section>
+<section id="the-payload-array">
+<h2>The Payload Array<a class="headerlink" href="#the-payload-array" title="Link to this heading">¶</a></h2>
+<p>An op carries about 170 bits, but the scheduler only needs a few of them to decide when it can run. So dispatch splits it in two:</p>
+<a class="reference internal image-reference" href="../_images/issue.svg"><img alt="scheduler and payload array" src="../_images/issue.svg" style="width: 100%;" />
+</a>
+<ul class="simple">
+<li><p><strong>The scheduler entry (39 bits)</strong> has what decides when the op can go. All 12 entries are compared with every finishing result every cycle, so each bit here is expensive.</p></li>
+<li><p><strong>The payload entry (129 bits)</strong> has everything else. Nobody searches it. It is written once at dispatch and read by ROB ID, so it fits in cheap LUT RAM.</p></li>
+</ul>
+<p>When the scheduler picks an op, its ROB ID reads the payload while its register numbers read the values, and both meet in the register read stage. Commit reads the payload too, for the PC and the destination.</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Payload field</p></th>
+<th class="head text-right"><p>Bits</p></th>
+<th class="head"><p>What it holds</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>PC</p></td>
+<td class="text-right"><p>32</p></td>
+<td><p>for branches, <code class="docutils literal notranslate"><span class="pre">AUIPC</span></code> and traps</p></td>
+</tr>
+<tr class="row-odd"><td><p>immediate</p></td>
+<td class="text-right"><p>32</p></td>
+<td><p>already sign extended</p></td>
+</tr>
+<tr class="row-even"><td><p>opcode</p></td>
+<td class="text-right"><p>7</p></td>
+<td><p>from the instruction</p></td>
+</tr>
+<tr class="row-odd"><td><p>function</p></td>
+<td class="text-right"><p>3 + 3 + 7</p></td>
+<td><p>which operation inside the opcode</p></td>
+</tr>
+<tr class="row-even"><td><p>destination name</p></td>
+<td class="text-right"><p>6 + 1</p></td>
+<td><p><code class="docutils literal notranslate"><span class="pre">rd</span></code>, and does it write one</p></td>
+</tr>
+<tr class="row-odd"><td><p>physical destination</p></td>
+<td class="text-right"><p>6</p></td>
+<td><p>where the result goes</p></td>
+</tr>
+<tr class="row-even"><td><p>CSR</p></td>
+<td class="text-right"><p>5</p></td>
+<td><p>a short number for the CSR’s 12-bit address</p></td>
+</tr>
+<tr class="row-odd"><td><p>FTQ entry</p></td>
+<td class="text-right"><p>4 + 1</p></td>
+<td><p>which <a class="reference internal" href="frontend.html#the-fetch-target-queue"><span class="std std-ref">FTQ</span></a> entry, and does it have one</p></td>
+</tr>
+<tr class="row-even"><td><p>fused</p></td>
+<td class="text-right"><p>1</p></td>
+<td><p>this op was two instructions</p></td>
+</tr>
+<tr class="row-odd"><td><p>more to come</p></td>
+<td class="text-right"><p>1</p></td>
+<td><p>more ops of the same P instruction follow</p></td>
+</tr>
+<tr class="row-even"><td><p>P control</p></td>
+<td class="text-right"><p>20</p></td>
+<td><p>see the <a class="reference internal" href="p-extension.html#decode"><span class="std std-ref">P extension</span></a></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+<section id="issue">
+<h2>Issue<a class="headerlink" href="#issue" title="Link to this heading">¶</a></h2>
+<p>The scheduler holds 12 waiting ops. Every cycle it does two things:</p>
+<ul class="simple">
+<li><p><strong>Wakeup:</strong> a finishing op announces its physical register, and every entry waiting for that register marks it ready.</p></li>
+<li><p><strong>Select:</strong> each <strong>issue port</strong>, one of four ways out of the scheduler, takes the oldest op that is ready and belongs to it.</p></li>
+</ul>
+<a class="reference internal image-reference" href="../_images/issue-circuit.svg"><img alt="wakeup and select for one of the 12 entries" src="../_images/issue-circuit.svg" style="width: 100%;" />
+</a>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head text-right"><p>Port</p></th>
+<th class="head"><p>Takes</p></th>
+<th class="head"><p>Feeds</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td class="text-right"><p>0, 1</p></td>
+<td><p>the oldest and second oldest ready ALU op or branch</p></td>
+<td><p>the two ALUs</p></td>
+</tr>
+<tr class="row-odd"><td class="text-right"><p>2</p></td>
+<td><p>the oldest ready load, store, atomic or CSR op</p></td>
+<td><p>AGU, CSR unit</p></td>
+</tr>
+<tr class="row-even"><td class="text-right"><p>3</p></td>
+<td><p>the oldest ready multiply, divide or P op</p></td>
+<td><p>MDPU (multiply, divide and P unit)</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Scheduler field</p></th>
+<th class="head text-right"><p>Bits</p></th>
+<th class="head"><p>What it holds</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>valid</p></td>
+<td class="text-right"><p>1</p></td>
+<td><p>the entry is in use</p></td>
+</tr>
+<tr class="row-odd"><td><p>ROB ID</p></td>
+<td class="text-right"><p>5</p></td>
+<td><p>which op this is, and where its payload is</p></td>
+</tr>
+<tr class="row-even"><td><p>sources</p></td>
+<td class="text-right"><p>3 x 6</p></td>
+<td><p>physical registers it reads; only P uses the third</p></td>
+</tr>
+<tr class="row-odd"><td><p>used</p></td>
+<td class="text-right"><p>3</p></td>
+<td><p>which of the three it really reads</p></td>
+</tr>
+<tr class="row-even"><td><p>ready</p></td>
+<td class="text-right"><p>3</p></td>
+<td><p>which of the three have their value</p></td>
+</tr>
+<tr class="row-odd"><td><p>class</p></td>
+<td class="text-right"><p>3</p></td>
+<td><p>ALU, multiply, memory or CSR; picks the port</p></td>
+</tr>
+<tr class="row-even"><td><p>fast destination</p></td>
+<td class="text-right"><p>6</p></td>
+<td><p>the register to announce early, for ALU ops</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>Next to the entries, one bit for each pair says which of the two is older.</p>
+<a class="reference internal image-reference" href="../_images/scheduler-states.svg"><img alt="the life of one scheduler entry" src="../_images/scheduler-states.svg" style="width: 100%;" />
+</a>
+<p><strong>Early wakeup.</strong> An ALU op announces its register as it enters the ALU, so an op that needs it can issue the next cycle and catch the value on its way out. A load announces its register before the cache knows if it hit. On a miss, the ops it woke are cancelled and wait for the real value.</p>
+<p><strong>Why tags instead of data.</strong> A tag is the number of a register, stored instead of its value. My previous core used four reservation stations that held operand values and snooped the result bus, and their compare-and-capture logic grew badly. Holding only register numbers costs one cycle to read the registers, but lets one 12-entry scheduler replace all four. Picking the oldest ready op over that scheduler measured +14.7% CoreMark per MHz against a 12-entry in-order window, for 368 LUTs.</p>
+</section>
+<section id="register-read">
+<h2>Register Read<a class="headerlink" href="#register-read" title="Link to this heading">¶</a></h2>
+<p>A picked op is only numbers: a ROB ID and up to three physical registers. This stage turns them into values:</p>
+<a class="reference internal image-reference" href="../_images/regread-circuit.svg"><img alt="reading one source of one op" src="../_images/regread-circuit.svg" style="width: 100%;" />
+</a>
+<p>A value that was computed a moment ago isn’t in the register file yet. So each register number is also compared with the results that are still on their way, and a match takes the value from there. This is <strong>forwarding</strong>.</p>
+<p><strong>Why the last OR gate.</strong> An ALU’s result from this same cycle is the last signal to arrive. It joins with one OR after all the muxes, since the other input is zero when it matches. A third source has no forwarding: only P uses it, and it waits until the value is in the register file.</p>
+</section>
+<section id="execute">
+<h2>Execute<a class="headerlink" href="#execute" title="Link to this heading">¶</a></h2>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Unit</p></th>
+<th class="head"><p>Runs</p></th>
+<th class="head"><p>Cycles</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>ALU x2</p></td>
+<td><p>RV32I math, branches, Zba, Zbb</p></td>
+<td><p>1</p></td>
+</tr>
+<tr class="row-odd"><td><p>AGU</p></td>
+<td><p>addresses for loads and stores</p></td>
+<td><p>1, then the <a class="reference internal" href="lsu.html"><span class="std std-doc">LSU</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p>MDPU</p></td>
+<td><p><a class="reference internal" href="m-extension.html"><span class="std std-doc">multiply, divide</span></a>, <a class="reference internal" href="p-extension.html"><span class="std std-doc">P</span></a></p></td>
+<td><p>4 for multiply and P; divide depends on the numbers</p></td>
+</tr>
+<tr class="row-odd"><td><p>CSR unit</p></td>
+<td><p>CSR instructions, only at the ROB head</p></td>
+<td><p>1</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<a class="reference internal image-reference" href="../_images/alu-circuit.svg"><img alt="one ALU" src="../_images/alu-circuit.svg" style="width: 100%;" />
+</a>
+<p>Every block computes at the same time and the operation picks one answer. Subtract inverts <code class="docutils literal notranslate"><span class="pre">b</span></code> with the XOR and adds one, and the same adder also makes the branch target. If the result bus is busy, the answer waits in the held register, and the next op can still take it from there.</p>
+<p><strong>Why Zba and Zbb have their own adder.</strong> Sharing the ALU’s adder put shift-and-add and min/max on the ALU-to-ALU loop, costing 0.55 ns. On their own logic they cost 1,541 LUTs for both ALUs and no slack.</p>
+<section id="writeback">
+<h3>Writeback<a class="headerlink" href="#writeback" title="Link to this heading">¶</a></h3>
+<p>Finished results go out on two <strong>result buses</strong> (together the CDB, common data bus), so two ops can finish in a cycle. The bus writes the register file, wakes the scheduler and marks the ROB entry done. If more than two units finish at once, the others hold their result and wait.</p>
+<a class="reference internal image-reference" href="../_images/writeback-circuit.svg"><img alt="two result buses and the arbiter" src="../_images/writeback-circuit.svg" style="width: 100%;" />
+</a>
+<p>A load always gets lane 1. The other units take turns for what is left.</p>
+</section>
+</section>
+<section id="commit">
+<h2>Commit<a class="headerlink" href="#commit" title="Link to this heading">¶</a></h2>
+<p>The reorder buffer (ROB) is a list of all ops in flight, in program order. Ops finish in any order, but they leave only from the front, up to two a cycle. First the idea, then the circuit:</p>
+<a class="reference internal image-reference" href="../_images/commit.svg"><img alt="ops retire in order" src="../_images/commit.svg" style="width: 100%;" />
+</a>
+<a class="reference internal image-reference" href="../_images/commit-circuit.svg"><img alt="checking the two oldest entries" src="../_images/commit-circuit.svg" style="width: 100%;" />
+</a>
+<p>Each cycle the two oldest entries are checked. Op 1 can only leave together with op 0, and the head moves by however many left. What retiring does depends on the op:</p>
+<ul class="simple">
+<li><p><strong>Writes a register:</strong> the committed RAT takes the new mapping, and the old register is free.</p></li>
+<li><p><strong>Store:</strong> the store queue may now write the cache.</p></li>
+<li><p><strong>Branch:</strong> the predictor learns the outcome. Only one retires a cycle, so the tables need one write port.</p></li>
+<li><p><strong>CSR, fence or a fault:</strong> retires alone, since it can change how everything after it runs.</p></li>
+<li><p><strong>Device stores and atomics:</strong> wait at the front until memory has answered.</p></li>
+</ul>
+<p>The ROB doesn’t hold results. Those are already in the physical registers, so retiring never copies a value. Besides the payload, which shares the same ID, one entry is 73 bits:</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Field</p></th>
+<th class="head text-right"><p>Bits</p></th>
+<th class="head"><p>What it holds</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>valid, done</p></td>
+<td class="text-right"><p>1 + 1</p></td>
+<td><p>in use, and finished</p></td>
+</tr>
+<tr class="row-odd"><td><p>branch result</p></td>
+<td class="text-right"><p>32</p></td>
+<td><p>the real target and whether it was taken, for branches only</p></td>
+</tr>
+<tr class="row-even"><td><p>CSR value</p></td>
+<td class="text-right"><p>32</p></td>
+<td><p>the new value, for CSR writes only</p></td>
+</tr>
+<tr class="row-odd"><td><p>CSR write</p></td>
+<td class="text-right"><p>1</p></td>
+<td><p>there is a CSR value to write</p></td>
+</tr>
+<tr class="row-even"><td><p>store sent</p></td>
+<td class="text-right"><p>1</p></td>
+<td><p>a device store or atomic was sent to memory</p></td>
+</tr>
+<tr class="row-odd"><td><p>atomic ready</p></td>
+<td class="text-right"><p>1</p></td>
+<td><p>an atomic has its address and data</p></td>
+</tr>
+<tr class="row-even"><td><p>device store</p></td>
+<td class="text-right"><p>1</p></td>
+<td><p>this store goes to a device</p></td>
+</tr>
+<tr class="row-odd"><td><p>refetch</p></td>
+<td class="text-right"><p>1</p></td>
+<td><p>a load that <a class="reference internal" href="lsu.html#load-speculation"><span class="std std-ref">ran too early</span></a></p></td>
+</tr>
+<tr class="row-even"><td><p>wrong guess</p></td>
+<td class="text-right"><p>1</p></td>
+<td><p>a mispredicted branch: flush when it retires</p></td>
+</tr>
+<tr class="row-odd"><td><p>saturated</p></td>
+<td class="text-right"><p>1</p></td>
+<td><p>a P result was clamped</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>There is no exception bit, because the core keeps <a class="reference internal" href="isa.html#step-by-step"><span class="std std-ref">one record of the oldest fault</span></a> instead.</p>
+<p>Here are four real entries in simulation, at <code class="docutils literal notranslate"><span class="pre">0x38</span></code> to <code class="docutils literal notranslate"><span class="pre">0x44</span></code>. In cycle N three are done but the oldest isn’t, so nothing retires. In N+1 it finishes and two retire, and in N+2 the other two follow.</p>
+<a class="reference internal image-reference" href="../_images/rob-commit-waveform.webp"><img alt="ROB entries completing out of order and committing in order, simulation waveform" src="../_images/rob-commit-waveform.webp" style="width: 100%;" />
+</a>
+</section>
+<section id="recovery">
+<h2>Recovery<a class="headerlink" href="#recovery" title="Link to this heading">¶</a></h2>
+<p>When a branch was guessed wrong, everything fetched after it has to go.</p>
+<a class="reference internal image-reference" href="../_images/recovery.svg"><img alt="recovering from a mispredicted branch" src="../_images/recovery.svg" style="width: 100%;" />
+</a>
+<ol class="arabic simple">
+<li><p><strong>The ALU finds the wrong guess.</strong> Fetch restarts on the right path in the next cycles, and rename stops so nothing new mixes with the wrong ops.</p></li>
+<li><p><strong>Older ops finish and retire</strong> as usual. The wrong ops may still run, but they can’t retire, because they are behind the branch.</p></li>
+<li><p><strong>The branch retires.</strong> Everything left in the backend is now on the wrong path, so all of it is flushed. The speculative RAT goes back to the committed one.</p></li>
+<li><p><strong>Rename starts again</strong> with the right instructions, which are already waiting in the instruction buffer.</p></li>
+</ol>
+<p>Traps, <code class="docutils literal notranslate"><span class="pre">MRET</span></code>, <code class="docutils literal notranslate"><span class="pre">FENCE.I</span></code> and a load that ran too early use the same flush.</p>
+<p><strong>Why no checkpoints.</strong> The usual faster way is to save a copy of the RAT at every branch and throw away only the ops after it. Then every op has to carry a list of the branches it depends on, and every queue needs logic to remove some entries and keep others. Here the front end refills while the backend finishes. Compared with checkpoints it costs 0.06% on CoreMark and saves 1,499 LUTs.</p>
+</section>
+<section id="limits">
+<h2>Limits<a class="headerlink" href="#limits" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>Two ALUs and one MDPU, and the divider does one divide at a time.</p></li>
+<li><p>Two results a cycle, so a burst of finishing ops has to queue.</p></li>
+<li><p>At most 32 ops in flight.</p></li>
+</ul>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          <a class="next-page" href="lsu.html">
+              <div class="page-info">
+                <div class="context">
+                  <span>Next</span>
+                </div>
+                <div class="title">Load Store Unit</div>
+              </div>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+            </a>
+          <a class="prev-page" href="frontend.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Previous</span>
+                </div>
+                
+                <div class="title">Frontend</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2026 Jason Huynh. All rights reserved.
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Backend</a><ul>
+<li><a class="reference internal" href="#rename">Rename</a></li>
+<li><a class="reference internal" href="#dispatch">Dispatch</a></li>
+<li><a class="reference internal" href="#the-payload-array">The Payload Array</a></li>
+<li><a class="reference internal" href="#issue">Issue</a></li>
+<li><a class="reference internal" href="#register-read">Register Read</a></li>
+<li><a class="reference internal" href="#execute">Execute</a><ul>
+<li><a class="reference internal" href="#writeback">Writeback</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#commit">Commit</a></li>
+<li><a class="reference internal" href="#recovery">Recovery</a></li>
+<li><a class="reference internal" href="#limits">Limits</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="../_static/documentation_options.js?v=3b5cce75"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
+    </body>
+</html>

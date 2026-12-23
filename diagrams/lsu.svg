@@ -1,0 +1,140 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1110 990" width="1110" height="990" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 z" fill="context-stroke" stroke="context-stroke"/></marker></defs>
+<rect width="1110" height="990" fill="#ffffff"/>
+<text x="30" y="40" font-size="22" font-weight="bold" fill="#000">Load/store unit: queues, alias check, cache port</text>
+<rect x="80" y="560" width="640" height="160" rx="18" fill="#dae8fc" stroke="#6c8ebf" opacity="0.6"/>
+<path d="M520,120 L600.0,120.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M280,280 L360.0,280.0" fill="none" stroke="#d79b00" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M640,160 L640.0,172.0 Q640,180 632.0,180.0 L488.0,180.0 Q480,180 480.0,188.0 L480.0,200.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M720,160 L720.0,172.0 Q720,180 720.0,188.0 L720.0,200.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M920,240 L760.0,240.0" fill="none" stroke="#9673a6" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M680,80 L680.0,68.0 Q680,60 672.0,60.0 L68.0,60.0 Q60,60 60.0,68.0 L60.0,632.0 Q60,640 68.0,640.0 L120.0,640.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#a)"/>
+<path d="M440,360 L440.0,400.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M640,360 L640.0,372.0 Q640,380 632.0,380.0 L508.0,380.0 Q500,380 500.0,388.0 L500.0,400.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M720,360 L720.0,372.0 Q720,380 720.0,388.0 L720.0,400.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M520,440 L600.0,440.0" fill="none" stroke="#d79b00" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M400,480 L400.0,492.0 Q400,500 392.0,500.0 L188.0,500.0 Q180,500 180.0,508.0 L180.0,600.0" fill="none" stroke="#d79b00" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M480,480 L480.0,512.0 Q480,520 480.0,528.0 L480.0,600.0" fill="none" stroke="#d79b00" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M620,480 L620.0,522.0 Q620,530 612.0,530.0 L486,530 A6,6 0 0 0 474,530 L228.0,530.0 Q220,530 220.0,538.0 L220.0,600.0" fill="none" stroke="#d6b656" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M660,480 L660.0,512.0 Q660,520 660.0,528.0 L660.0,640.0" fill="none" stroke="#d6b656" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M360,640 L280.0,640.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M240,680 L240.0,692.0 Q240,700 248.0,700.0 L612.0,700.0 Q620,700 620.0,692.0 L620.0,680.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M680,668 L692.0,668.0 Q700,668 708.0,668.0 L952.0,668.0 Q960,668 960.0,660.0 L960.0,280.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M680,652 L692.0,652.0 Q700,652 708.0,652.0 L872.0,652.0 Q880,652 880.0,660.0 L880.0,760.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M660,680 L660.0,712.0 Q660,720 660.0,728.0 L660.0,760.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M180,680 L180.0,712.0 Q180,720 180.0,728.0 L180.0,760.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M200,840 L200.0,880.0" fill="none" stroke="#666666" stroke-width="1.3" marker-start="url(#a)" marker-end="url(#a)"/>
+<path d="M280,800 L432.0,800.0 Q440,800 440.0,808.0 L440.0,880.0" fill="none" stroke="#666666" stroke-width="1.3" marker-start="url(#a)" marker-end="url(#a)"/>
+<rect x="360" y="80" width="160" height="80" rx="12.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="440.0" y="116" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Issue port 2</text>
+<text x="440.0" y="132" font-size="10" text-anchor="middle" fill="#000">register read</text>
+<path d="M435,160 L440,150 L445,160 z" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<rect x="600" y="80" width="160" height="80" rx="12.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="680.0" y="109" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">AGU</text>
+<text x="680.0" y="124" font-size="10" text-anchor="middle" fill="#000">base + offset</text>
+<text x="680.0" y="139" font-size="10" text-anchor="middle" fill="#000">align check</text>
+<path d="M675,160 L680,150 L685,160 z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<rect x="120" y="200" width="160" height="160" rx="24.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<text x="200.0" y="224" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Load-wait table</text>
+<rect x="120" y="240" width="160" height="40" rx="20" fill="#ffe6cc" stroke="#d79b00" stroke-width="1" opacity="0.7"/>
+<text x="200.0" y="263" font-size="9" text-anchor="middle" fill="#000">256 x 1 bit</text>
+<rect x="120" y="280" width="160" height="40" rx="20" fill="#ffe6cc" stroke="#d79b00" stroke-width="1" opacity="0.7"/>
+<text x="200.0" y="303" font-size="9" text-anchor="middle" fill="#000">by pc hash</text>
+<rect x="120" y="320" width="160" height="40" rx="20" fill="#ffe6cc" stroke="#d79b00" stroke-width="1" opacity="0.7"/>
+<path d="M195,360 L200,350 L205,360 z" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<rect x="360" y="200" width="160" height="160" rx="24.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="440.0" y="224" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Load queue (12)</text>
+<rect x="360" y="240" width="160" height="40" rx="20" fill="#d5e8d4" stroke="#82b366" stroke-width="1" opacity="0.7"/>
+<text x="440.0" y="263" font-size="9" text-anchor="middle" fill="#000">tag | addr | mask | wait</text>
+<rect x="360" y="280" width="160" height="40" rx="20" fill="#d5e8d4" stroke="#82b366" stroke-width="1" opacity="0.7"/>
+<rect x="360" y="320" width="160" height="40" rx="20" fill="#d5e8d4" stroke="#82b366" stroke-width="1" opacity="0.7"/>
+<path d="M435,360 L440,350 L445,360 z" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<rect x="600" y="200" width="160" height="160" rx="24.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="680.0" y="224" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Store queue (12)</text>
+<rect x="600" y="240" width="160" height="40" rx="20" fill="#d5e8d4" stroke="#82b366" stroke-width="1" opacity="0.7"/>
+<text x="680.0" y="263" font-size="9" text-anchor="middle" fill="#000">tag | addr | data | commit</text>
+<rect x="600" y="280" width="160" height="40" rx="20" fill="#d5e8d4" stroke="#82b366" stroke-width="1" opacity="0.7"/>
+<rect x="600" y="320" width="160" height="40" rx="20" fill="#d5e8d4" stroke="#82b366" stroke-width="1" opacity="0.7"/>
+<path d="M675,360 L680,350 L685,360 z" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<rect x="920" y="200" width="160" height="80" rx="12.0" fill="#e1d5e7" stroke="#9673a6" stroke-width="1"/>
+<text x="1000.0" y="236" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">ROB</text>
+<text x="1000.0" y="252" font-size="10" text-anchor="middle" fill="#000">head, retire_ids</text>
+<rect x="360" y="400" width="160" height="80" rx="12.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<text x="440.0" y="429" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Issue select</text>
+<text x="440.0" y="444" font-size="10" text-anchor="middle" fill="#000">a ready load, or the</text>
+<text x="440.0" y="459" font-size="10" text-anchor="middle" fill="#000">oldest committed store</text>
+<path d="M435,480 L440,470 L445,480 z" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<rect x="600" y="400" width="160" height="80" rx="12.0" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="680.0" y="429" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Alias check</text>
+<text x="680.0" y="444" font-size="10" text-anchor="middle" fill="#000">against older stores:</text>
+<text x="680.0" y="459" font-size="10" text-anchor="middle" fill="#000">forward, bounce or go</text>
+<path d="M675,480 L680,470 L685,480 z" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<rect x="120" y="600" width="160" height="80" rx="12.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="200.0" y="636" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Request</text>
+<text x="200.0" y="652" font-size="10" text-anchor="middle" fill="#000">pending_q: one in flight</text>
+<path d="M195,680 L200,670 L205,680 z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<rect x="360" y="600" width="160" height="80" rx="12.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="440.0" y="636" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">AMO sequencer</text>
+<text x="440.0" y="652" font-size="10" text-anchor="middle" fill="#000">amo_state_q</text>
+<path d="M435,680 L440,670 L445,680 z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<rect x="600" y="640" width="80" height="40" rx="6.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="640.0" y="664" font-size="12" text-anchor="middle" fill="#000">result</text>
+<path d="M635,680 L640,670 L645,680 z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<rect x="120" y="760" width="160" height="80" rx="12.0" fill="#f5f5f5" stroke="#666666" stroke-width="1"/>
+<text x="200.0" y="796" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">dmem_router</text>
+<text x="200.0" y="812" font-size="10" text-anchor="middle" fill="#000">by address</text>
+<rect x="600" y="760" width="160" height="40" rx="20.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1" opacity="0.7"/>
+<text x="680.0" y="784" font-size="9" font-weight="bold" text-anchor="middle" fill="#000">CDB lane</text>
+<rect x="840" y="760" width="160" height="80" rx="12.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="920.0" y="796" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Scheduler</text>
+<text x="920.0" y="812" font-size="10" text-anchor="middle" fill="#000">early wake</text>
+<rect x="120" y="880" width="160" height="80" rx="12.0" fill="#e1d5e7" stroke="#9673a6" stroke-width="1"/>
+<text x="200.0" y="916" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">L1 D-cache</text>
+<text x="200.0" y="932" font-size="10" text-anchor="middle" fill="#000">cacheable</text>
+<rect x="360" y="880" width="160" height="80" rx="12.0" fill="#f5f5f5" stroke="#666666" stroke-width="1"/>
+<text x="440.0" y="916" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">AXI crossbar</text>
+<text x="440.0" y="932" font-size="10" text-anchor="middle" fill="#000">DMA region, MMIO</text>
+<text x="560" y="123" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">fu_packets[3]</text>
+<text x="560" y="123" font-size="9" text-anchor="middle" fill="#666">fu_packets[3]</text>
+<text x="320" y="283" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">ld_wait_bit</text>
+<text x="320" y="283" font-size="9" text-anchor="middle" fill="#666">ld_wait_bit</text>
+<text x="560" y="183" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">agu_result</text>
+<text x="560" y="183" font-size="9" text-anchor="middle" fill="#666">agu_result</text>
+<text x="720" y="183" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">agu_store_data</text>
+<text x="720" y="183" font-size="9" text-anchor="middle" fill="#666">agu_store_data</text>
+<text x="840" y="243" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">commit_store_vals</text>
+<text x="840" y="243" font-size="9" text-anchor="middle" fill="#666">commit_store_vals</text>
+<text x="340" y="63" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">agu_load_early, agu_compare_addr</text>
+<text x="340" y="63" font-size="9" text-anchor="middle" fill="#666">agu_load_early, agu_compare_addr</text>
+<text x="440" y="383" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">load</text>
+<text x="440" y="383" font-size="9" text-anchor="middle" fill="#666">load</text>
+<text x="572" y="383" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">store</text>
+<text x="572" y="383" font-size="9" text-anchor="middle" fill="#666">store</text>
+<text x="720" y="383" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">older stores</text>
+<text x="720" y="383" font-size="9" text-anchor="middle" fill="#666">older stores</text>
+<text x="560" y="443" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">iss_pkt_q</text>
+<text x="560" y="443" font-size="9" text-anchor="middle" fill="#666">iss_pkt_q</text>
+<text x="300" y="503" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">dmem_pkt</text>
+<text x="300" y="503" font-size="9" text-anchor="middle" fill="#666">dmem_pkt</text>
+<text x="480" y="551" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">atomic</text>
+<text x="480" y="551" font-size="9" text-anchor="middle" fill="#666">atomic</text>
+<text x="560" y="533" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">dmem_cancel</text>
+<text x="560" y="533" font-size="9" text-anchor="middle" fill="#666">dmem_cancel</text>
+<text x="660" y="555" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">forward_pkt</text>
+<text x="660" y="555" font-size="9" text-anchor="middle" fill="#666">forward_pkt</text>
+<text x="320" y="643" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">AMO access</text>
+<text x="320" y="643" font-size="9" text-anchor="middle" fill="#666">AMO access</text>
+<text x="420" y="703" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">load data</text>
+<text x="420" y="703" font-size="9" text-anchor="middle" fill="#666">load data</text>
+<text x="960" y="443" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">store_result, lsu_exception</text>
+<text x="960" y="443" font-size="9" text-anchor="middle" fill="#666">store_result, lsu_exception</text>
+<text x="784" y="655" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">spec_wake, spec_check</text>
+<text x="784" y="655" font-size="9" text-anchor="middle" fill="#666">spec_wake, spec_check</text>
+<text x="660" y="743" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">mem_result</text>
+<text x="660" y="743" font-size="9" text-anchor="middle" fill="#666">mem_result</text>
+<text x="180" y="743" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">dcache_req / resp</text>
+<text x="180" y="743" font-size="9" text-anchor="middle" fill="#666">dcache_req / resp</text>
+<text x="360" y="803" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">core_axi_req</text>
+<text x="360" y="803" font-size="9" text-anchor="middle" fill="#666">core_axi_req</text>
+<text x="400.0" y="578" font-size="12" font-weight="bold" text-anchor="middle" fill="#333">lsu.sv</text>
+</svg>

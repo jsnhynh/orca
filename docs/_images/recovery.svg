@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 910 430" width="910" height="430" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 z" fill="context-stroke" stroke="context-stroke"/></marker></defs>
+<rect width="910" height="430" fill="#ffffff"/>
+<text x="30" y="40" font-size="22" font-weight="bold" fill="#000">Recovering from a mispredicted branch</text>
+<rect x="200" y="120" width="160" height="40" rx="6.0" fill="#f8cecc" stroke="#b85450" stroke-width="1"/>
+<text x="280.0" y="144" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">wrong path</text>
+<rect x="360" y="120" width="320" height="40" rx="6.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="520.0" y="144" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">right path, fills the buffer</text>
+<rect x="680" y="120" width="200" height="40" rx="6.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="780.0" y="144" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">right path</text>
+<rect x="200" y="200" width="160" height="40" rx="6.0" fill="#f8cecc" stroke="#b85450" stroke-width="1"/>
+<text x="280.0" y="224" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">wrong path</text>
+<rect x="360" y="200" width="320" height="40" rx="6.0" fill="#f5f5f5" stroke="#666666" stroke-width="1"/>
+<text x="520.0" y="224" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">stopped</text>
+<rect x="680" y="200" width="200" height="40" rx="6.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="780.0" y="224" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">right path</text>
+<rect x="200" y="280" width="160" height="40" rx="6.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="280.0" y="304" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">older ops, branch</text>
+<rect x="360" y="280" width="240" height="40" rx="6.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="480.0" y="304" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">older ops finish</text>
+<rect x="600" y="280" width="80" height="40" rx="6.0" fill="#f8cecc" stroke="#b85450" stroke-width="1"/>
+<text x="640.0" y="304" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">flush</text>
+<rect x="680" y="280" width="200" height="40" rx="6.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="780.0" y="304" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">right path</text>
+<rect x="200" y="360" width="400" height="40" rx="6.0" fill="#e1d5e7" stroke="#9673a6" stroke-width="1"/>
+<text x="400.0" y="384" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">older ops retire</text>
+<rect x="600" y="360" width="80" height="40" rx="6.0" fill="#f8cecc" stroke="#b85450" stroke-width="1"/>
+<text x="640.0" y="384" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">branch</text>
+<rect x="680" y="360" width="200" height="40" rx="6.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="780.0" y="384" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">right path, later</text>
+<text x="40" y="144.0" font-size="11" text-anchor="start" font-weight="bold" fill="#000">Fetch, decode</text>
+<text x="40" y="224.0" font-size="11" text-anchor="start" font-weight="bold" fill="#000">Rename</text>
+<text x="40" y="304.0" font-size="11" text-anchor="start" font-weight="bold" fill="#000">Execute</text>
+<text x="40" y="384.0" font-size="11" text-anchor="start" font-weight="bold" fill="#000">Commit</text>
+<text x="360" y="100.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#000">the ALU finds the mispredict</text>
+<text x="640" y="100.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#000">the branch retires</text>
+</svg>

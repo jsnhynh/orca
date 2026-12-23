@@ -1,0 +1,727 @@
+<!doctype html>
+<html class="no-js" lang="en" data-content_root="../">
+  <head><meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <meta name="color-scheme" content="light dark"><meta name="viewport" content="width=device-width, initial-scale=1" />
+<link rel="index" title="Index" href="../genindex.html"><link rel="search" title="Search" href="../search.html"><link rel="next" title="Backend" href="backend.html"><link rel="prev" title="ISA and Traps" href="isa.html">
+
+    <!-- Generated with Sphinx 9.2.0 and Furo 2025.12.19 -->
+        <title>Frontend - ORCA</title>
+      <link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=d111a655" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo.css?v=7bdb33bb" />
+    <link rel="stylesheet" type="text/css" href="../_static/styles/furo-extensions.css?v=8dab3a3b" />
+    <link rel="stylesheet" type="text/css" href="../_static/orca.css?v=4ed7d81a" />
+    
+    
+
+
+<style>
+  body {
+    --color-code-background: #f2f2f2;
+  --color-code-foreground: #1e1e1e;
+  --color-brand-primary: #3973DA;
+  --color-brand-content: #3973DA;
+  
+  }
+  @media not print {
+    body[data-theme="dark"] {
+      --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #5aa9f0;
+  --color-brand-content: #5aa9f0;
+  
+    }
+    @media (prefers-color-scheme: dark) {
+      body:not([data-theme="light"]) {
+        --color-code-background: #202020;
+  --color-code-foreground: #d0d0d0;
+  --color-brand-primary: #5aa9f0;
+  --color-brand-content: #5aa9f0;
+  
+      }
+    }
+  }
+</style></head>
+  <body>
+    
+    <script>
+      document.body.dataset.theme = localStorage.getItem("theme") || "auto";
+    </script>
+    
+
+<svg xmlns="http://www.w3.org/2000/svg" style="display: none;">
+  <symbol id="svg-toc" viewBox="0 0 24 24">
+    <title>Contents</title>
+    <svg stroke="currentColor" fill="currentColor" stroke-width="0" viewBox="0 0 1024 1024">
+      <path d="M408 442h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8zm-8 204c0 4.4 3.6 8 8 8h480c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8H408c-4.4 0-8 3.6-8 8v56zm504-486H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zm0 632H120c-4.4 0-8 3.6-8 8v56c0 4.4 3.6 8 8 8h784c4.4 0 8-3.6 8-8v-56c0-4.4-3.6-8-8-8zM115.4 518.9L271.7 642c5.8 4.6 14.4.5 14.4-6.9V388.9c0-7.4-8.5-11.5-14.4-6.9L115.4 505.1a8.74 8.74 0 0 0 0 13.8z"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-menu" viewBox="0 0 24 24">
+    <title>Menu</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-menu">
+      <line x1="3" y1="12" x2="21" y2="12"></line>
+      <line x1="3" y1="6" x2="21" y2="6"></line>
+      <line x1="3" y1="18" x2="21" y2="18"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-arrow-right" viewBox="0 0 24 24">
+    <title>Expand</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="feather-chevron-right">
+      <polyline points="9 18 15 12 9 6"></polyline>
+    </svg>
+  </symbol>
+  <symbol id="svg-sun" viewBox="0 0 24 24">
+    <title>Light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="feather-sun">
+      <circle cx="12" cy="12" r="5"></circle>
+      <line x1="12" y1="1" x2="12" y2="3"></line>
+      <line x1="12" y1="21" x2="12" y2="23"></line>
+      <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
+      <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
+      <line x1="1" y1="12" x2="3" y2="12"></line>
+      <line x1="21" y1="12" x2="23" y2="12"></line>
+      <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
+      <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon" viewBox="0 0 24 24">
+    <title>Dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-moon">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z" />
+    </svg>
+  </symbol>
+  <symbol id="svg-sun-with-moon" viewBox="0 0 24 24">
+    <title>Auto light/dark, in light mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path style="opacity: 50%" d="M 5.411 14.504 C 5.471 14.504 5.532 14.504 5.591 14.504 C 3.639 16.319 4.383 19.569 6.931 20.352 C 7.693 20.586 8.512 20.551 9.25 20.252 C 8.023 23.207 4.056 23.725 2.11 21.184 C 0.166 18.642 1.702 14.949 4.874 14.536 C 5.051 14.512 5.231 14.5 5.411 14.5 L 5.411 14.504 Z"/>
+      <line x1="14.5" y1="3.25" x2="14.5" y2="1.25"/>
+      <line x1="14.5" y1="15.85" x2="14.5" y2="17.85"/>
+      <line x1="10.044" y1="5.094" x2="8.63" y2="3.68"/>
+      <line x1="19" y1="14.05" x2="20.414" y2="15.464"/>
+      <line x1="8.2" y1="9.55" x2="6.2" y2="9.55"/>
+      <line x1="20.8" y1="9.55" x2="22.8" y2="9.55"/>
+      <line x1="10.044" y1="14.006" x2="8.63" y2="15.42"/>
+      <line x1="19" y1="5.05" x2="20.414" y2="3.636"/>
+      <circle cx="14.5" cy="9.55" r="3.6"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-moon-with-sun" viewBox="0 0 24 24">
+    <title>Auto light/dark, in dark mode</title>
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round"
+      class="icon-custom-derived-from-feather-sun-and-tabler-moon">
+      <path d="M 8.282 7.007 C 8.385 7.007 8.494 7.007 8.595 7.007 C 5.18 10.184 6.481 15.869 10.942 17.24 C 12.275 17.648 13.706 17.589 15 17.066 C 12.851 22.236 5.91 23.143 2.505 18.696 C -0.897 14.249 1.791 7.786 7.342 7.063 C 7.652 7.021 7.965 7 8.282 7 L 8.282 7.007 Z"/>
+      <line style="opacity: 50%" x1="18" y1="3.705" x2="18" y2="2.5"/>
+      <line style="opacity: 50%" x1="18" y1="11.295" x2="18" y2="12.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="4.816" x2="14.464" y2="3.964"/>
+      <line style="opacity: 50%" x1="20.711" y1="10.212" x2="21.563" y2="11.063"/>
+      <line style="opacity: 50%" x1="14.205" y1="7.5" x2="13.001" y2="7.5"/>
+      <line style="opacity: 50%" x1="21.795" y1="7.5" x2="23" y2="7.5"/>
+      <line style="opacity: 50%" x1="15.316" y1="10.184" x2="14.464" y2="11.036"/>
+      <line style="opacity: 50%" x1="20.711" y1="4.789" x2="21.563" y2="3.937"/>
+      <circle style="opacity: 50%" cx="18" cy="7.5" r="2.169"/>
+    </svg>
+  </symbol>
+  <symbol id="svg-pencil" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-pencil-code">
+      <path d="M4 20h4l10.5 -10.5a2.828 2.828 0 1 0 -4 -4l-10.5 10.5v4" />
+      <path d="M13.5 6.5l4 4" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+  <symbol id="svg-eye" viewBox="0 0 24 24">
+    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+      stroke-width="1" stroke-linecap="round" stroke-linejoin="round" class="icon-tabler-eye-code">
+      <path stroke="none" d="M0 0h24v24H0z" fill="none" />
+      <path d="M10 12a2 2 0 1 0 4 0a2 2 0 0 0 -4 0" />
+      <path
+        d="M11.11 17.958c-3.209 -.307 -5.91 -2.293 -8.11 -5.958c2.4 -4 5.4 -6 9 -6c3.6 0 6.6 2 9 6c-.21 .352 -.427 .688 -.647 1.008" />
+      <path d="M20 21l2 -2l-2 -2" />
+      <path d="M17 17l-2 2l2 2" />
+    </svg>
+  </symbol>
+</svg>
+
+<input type="checkbox" class="sidebar-toggle" name="__navigation" id="__navigation" aria-label="Toggle site navigation sidebar">
+<input type="checkbox" class="sidebar-toggle" name="__toc" id="__toc" aria-label="Toggle table of contents sidebar">
+<label class="overlay sidebar-overlay" for="__navigation"></label>
+<label class="overlay toc-overlay" for="__toc"></label>
+
+<a class="skip-to-content muted-link" href="#furo-main-content">Skip to content</a>
+
+
+
+<div class="page">
+  <header class="mobile-header">
+    <div class="header-left">
+      <label class="nav-overlay-icon" for="__navigation">
+        <span class="icon"><svg><use href="#svg-menu"></use></svg></span>
+      </label>
+    </div>
+    <div class="header-center">
+      <a href="../index.html"><div class="brand">ORCA</div></a>
+    </div>
+    <div class="header-right">
+      <div class="theme-toggle-container theme-toggle-header">
+        <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+          <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+          <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+          <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+          <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+        </button>
+      </div>
+      <label class="toc-overlay-icon toc-header-icon" for="__toc">
+        <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+      </label>
+    </div>
+  </header>
+  <aside class="sidebar-drawer">
+    <div class="sidebar-container">
+      
+      <div class="sidebar-sticky"><a class="sidebar-brand" href="../index.html">
+  
+  <span class="sidebar-brand-text">ORCA</span>
+  
+</a><form class="sidebar-search-container" method="get" action="../search.html" role="search">
+  <input class="sidebar-search" placeholder="Search" name="q" aria-label="Search">
+  <input type="hidden" name="check_keywords" value="yes">
+  <input type="hidden" name="area" value="default">
+</form>
+<div id="searchbox"></div><div class="sidebar-scroll"><div class="sidebar-tree">
+  <p class="caption" role="heading"><span class="caption-text">Overview</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../index.html">Overview</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Microarchitecture</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="isa.html">ISA and Traps</a></li>
+<li class="toctree-l1 current current-page"><a class="current reference internal" href="#">Frontend</a></li>
+<li class="toctree-l1"><a class="reference internal" href="backend.html">Backend</a></li>
+<li class="toctree-l1"><a class="reference internal" href="lsu.html">Load Store Unit</a></li>
+<li class="toctree-l1"><a class="reference internal" href="m-extension.html">M Extension</a></li>
+<li class="toctree-l1"><a class="reference internal" href="a-extension.html">A Extension</a></li>
+<li class="toctree-l1"><a class="reference internal" href="p-extension.html">P Extension</a></li>
+<li class="toctree-l1"><a class="reference internal" href="memory.html">Memory</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Verification</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../verification/index.html">Verification</a></li>
+</ul>
+<p class="caption" role="heading"><span class="caption-text">Bring-Up</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../bringup/fpga.html">FPGA Bring-Up</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../bringup/linux.html">Linux Bring-Up</a></li>
+</ul>
+
+</div>
+</div>
+
+      </div>
+      
+    </div>
+  </aside>
+  <div class="main">
+    <div class="content">
+      <div class="article-container">
+        <a href="#" class="back-to-top muted-link">
+          <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+            <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+          </svg>
+          <span>Back to top</span>
+        </a>
+        <div class="content-icon-container">
+          <div class="theme-toggle-container theme-toggle-content">
+            <button class="theme-toggle" aria-label="Toggle Light / Dark / Auto color theme">
+              <svg class="theme-icon-when-auto-light"><use href="#svg-sun-with-moon"></use></svg>
+              <svg class="theme-icon-when-auto-dark"><use href="#svg-moon-with-sun"></use></svg>
+              <svg class="theme-icon-when-dark"><use href="#svg-moon"></use></svg>
+              <svg class="theme-icon-when-light"><use href="#svg-sun"></use></svg>
+            </button>
+          </div>
+          <label class="toc-overlay-icon toc-content-icon" for="__toc">
+            <span class="icon"><svg><use href="#svg-toc"></use></svg></span>
+          </label>
+        </div>
+        <article role="main" id="furo-main-content">
+          <section id="frontend">
+<h1>Frontend<a class="headerlink" href="#frontend" title="Link to this heading">¶</a></h1>
+<p>The frontend keeps the rest of the core fed: it picks the next PC every cycle, reads two instructions there, and decodes them. The hard part is branches. A branch is fetched in cycle 1, but the ALU only knows where it goes in cycle 7 at the earliest. Waiting would waste six cycles on every branch, so the frontend guesses and keeps going. The RTL is in <code class="docutils literal notranslate"><span class="pre">rtl/cpu/0-branch/</span></code>, <code class="docutils literal notranslate"><span class="pre">1-fetch/</span></code> and <code class="docutils literal notranslate"><span class="pre">2-decode/</span></code>.</p>
+<a class="reference internal image-reference" href="../_images/fetch.svg"><img alt="fetch guesses in one cycle and checks in the next" src="../_images/fetch.svg" style="width: 100%;" />
+</a>
+<section id="branch-prediction">
+<h2>Branch Prediction<a class="headerlink" href="#branch-prediction" title="Link to this heading">¶</a></h2>
+<p>A guess has to answer three questions: is there a branch here, will it be taken, and where does it go. Different parts answer them:</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Part</p></th>
+<th class="head"><p>Answers</p></th>
+<th class="head"><p>Size</p></th>
+<th class="head"><p>Answer comes</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>L0</p></td>
+<td><p>all three, roughly</p></td>
+<td><p>512 entries, LUT RAM</p></td>
+<td><p>in the same cycle</p></td>
+</tr>
+<tr class="row-odd"><td><p>BTB (branch target buffer)</p></td>
+<td><p>is there a branch, and where does it go</p></td>
+<td><p>512 entries, block RAM</p></td>
+<td><p>a cycle later</p></td>
+</tr>
+<tr class="row-even"><td><p>TAGE</p></td>
+<td><p>will it be taken</p></td>
+<td><p>512 + 4 x 1,024 entries, block RAM</p></td>
+<td><p>a cycle later</p></td>
+</tr>
+<tr class="row-odd"><td><p>RAS (return address stack)</p></td>
+<td><p>where does this return go</p></td>
+<td><p>16 entries</p></td>
+<td><p>a cycle later</p></td>
+</tr>
+<tr class="row-even"><td><p>FTQ (fetch target queue)</p></td>
+<td><p>nothing; it remembers the guess until the branch retires</p></td>
+<td><p>16 entries</p></td>
+<td><p></p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>On CoreMark, 99.0% of conditional branches are guessed right, which is 1.9 wrong guesses per thousand instructions.</p>
+<p><strong>Two speeds.</strong> The FPGA has two kinds of memory: small ones built from its logic cells (LUTs), called LUT RAM, that answer in the same cycle, and big block RAMs that answer a cycle later. Bigger tables guess better, but they live in block RAM, and the I-cache needs its next address right now. So the small L0 answers immediately, and the big tables check it one cycle later. If they disagree, fetch goes back and the core loses one cycle.</p>
+<p><strong>Why an L0.</strong> I first planned the whole predictor in LUTs, like the 2-bit predictor and BTB of my first core, so it would answer in the same cycle. In block RAM the BTB and TAGE answer a cycle late, and I didn’t want a one-cycle bubble on every taken branch. So the L0 is small, organized like a cache and combinational like that first predictor.</p>
+<section id="the-l0">
+<h3>The L0<a class="headerlink" href="#the-l0" title="Link to this heading">¶</a></h3>
+<p>The core fetches 64 bits at a time, which is two instructions, called a <strong>fetch group</strong>. Each L0 entry covers one group and is 42 bits:</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Field</p></th>
+<th class="head text-right"><p>Bits</p></th>
+<th class="head"><p>What it holds</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>tag</p></td>
+<td class="text-right"><p>8</p></td>
+<td><p>part of the PC, to check that the entry belongs to this group</p></td>
+</tr>
+<tr class="row-odd"><td><p>slot</p></td>
+<td class="text-right"><p>1</p></td>
+<td><p>which of the two instructions is the branch</p></td>
+</tr>
+<tr class="row-even"><td><p>direction</p></td>
+<td class="text-right"><p>3</p></td>
+<td><p>one of the eight states below</p></td>
+</tr>
+<tr class="row-odd"><td><p>target</p></td>
+<td class="text-right"><p>30</p></td>
+<td><p>where the branch goes; the low 2 bits are always 0</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The tag is only part of the PC, so sometimes the wrong entry matches. That costs one cycle and never a wrong result, since the big tables check every guess.</p>
+<p>The direction field remembers how the branch has behaved. Green states predict taken and grey ones not taken, and each time the branch retires, what it really did picks the arrow to follow:</p>
+<a class="reference internal image-reference" href="../_images/l0-states.svg"><img alt="the eight states of the L0 direction field" src="../_images/l0-states.svg" style="width: 100%;" />
+</a>
+<p>The two strong states need two odd outcomes in a row before they predict the other way. The four flip states catch a branch that changes every time (taken, not taken, taken, …). Flip 1 and 2 notice that it is changing, and flip 3 and 4 then predict the opposite of what just happened.</p>
+<p><strong>Why a direction field.</strong> The L0 used to drop an entry on most not-taken outcomes, so a branch that changes direction kept being removed and added again. With a counter, CoreMark needs 41,998 repairs instead of 63,338 and takes 1.39% fewer cycles, for one bit per entry.</p>
+<p><strong>Why the flip states.</strong> An ordinary 2-bit counter gets a flipping branch wrong every time, and CoreMark has one in its matrix code. These states save another 0.77% of its cycles in simulation (1,611,305 to 1,598,939) and score 0.79% more on the board. They fit in the same three bits because the empty state replaced a separate valid bit.</p>
+</section>
+<section id="the-btb-and-return-stack">
+<h3>The BTB and Return Stack<a class="headerlink" href="#the-btb-and-return-stack" title="Link to this heading">¶</a></h3>
+<p>The BTB remembers branches and jumps it has seen. Each group of two entries (2-way) shares one slot in the table, so two branches can live at the same index. An entry is 47 bits:</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Field</p></th>
+<th class="head text-right"><p>Bits</p></th>
+<th class="head"><p>What it holds</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>valid</p></td>
+<td class="text-right"><p>1</p></td>
+<td><p>the entry is in use</p></td>
+</tr>
+<tr class="row-odd"><td><p>tag</p></td>
+<td class="text-right"><p>12</p></td>
+<td><p>part of the PC</p></td>
+</tr>
+<tr class="row-even"><td><p>target</p></td>
+<td class="text-right"><p>32</p></td>
+<td><p>where it went last time</p></td>
+</tr>
+<tr class="row-odd"><td><p>type</p></td>
+<td class="text-right"><p>2</p></td>
+<td><p>conditional branch, jump, call or return</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>A <code class="docutils literal notranslate"><span class="pre">JAL</span></code> or branch the BTB has never seen can still be followed: fetch adds the immediate to the PC itself, so the target is known without a table.</p>
+<p>Returns are different, since one function returns to many places. The <strong>RAS</strong> is a small stack of 16 return addresses, 32 bits each. A call pushes the address after it, and a return pops it.</p>
+</section>
+<section id="tage">
+<h3>TAGE<a class="headerlink" href="#tage" title="Link to this heading">¶</a></h3>
+<p>TAGE guesses whether a conditional branch is taken. Its idea is that a branch often depends on what the branches before it did. The core keeps that as <strong>global history</strong>: one bit for each recent branch, 1 for taken, 96 bits long.</p>
+<ul class="simple">
+<li><p>The <strong>base table</strong> looks only at the PC. It has 512 entries of 3 bits: valid (1) and a counter (2).</p></li>
+<li><p><strong>Four more tables</strong> mix the PC with the last 5, 14, 38 or 96 bits of history to pick an entry. Each has 1,024 entries of 14 bits.</p></li>
+<li><p><strong>The longest history that matches wins.</strong> If no tag matches, the base table answers.</p></li>
+</ul>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Field in the four tables</p></th>
+<th class="head text-right"><p>Bits</p></th>
+<th class="head"><p>What it holds</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>valid</p></td>
+<td class="text-right"><p>1</p></td>
+<td><p>the entry is in use</p></td>
+</tr>
+<tr class="row-odd"><td><p>tag</p></td>
+<td class="text-right"><p>8</p></td>
+<td><p>checks that the entry belongs to this branch and history</p></td>
+</tr>
+<tr class="row-even"><td><p>counter</p></td>
+<td class="text-right"><p>3</p></td>
+<td><p>0 to 3 predict not taken, 4 to 7 predict taken</p></td>
+</tr>
+<tr class="row-odd"><td><p>useful</p></td>
+<td class="text-right"><p>2</p></td>
+<td><p>how often this entry was right when the next best guess was wrong</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>The tables learn when a branch retires. If the guess was wrong, the branch gets a new entry in a table with longer history, but only over an entry that is no longer useful. If they are all still useful, their useful counters go down instead.</p>
+<a class="reference internal image-reference" href="../_images/tage.svg"><img alt="TAGE, BTB, RAS and FTQ" src="../_images/tage.svg" style="width: 100%;" />
+</a>
+<p><strong>Why TAGE.</strong> I went straight to TAGE instead of a simpler predictor because I wanted to learn how modern predictors work.</p>
+<p><strong>Why 96 bits of history.</strong> Going from {4, 10, 24, 64} to {5, 14, 38, 96}, together with keeping useful entries, cut the wrong guesses of a plain <code class="docutils literal notranslate"><span class="pre">-O3</span></code> CoreMark from 6,608 to 3,985 and its cycles by 1.44%, for about 360 LUTs. A model with 16 to 64 times the storage gains at most another 0.3%: most of what is left is the merge sort comparing random data.</p>
+</section>
+<section id="checking-the-guess">
+<h3>Checking the Guess<a class="headerlink" href="#checking-the-guess" title="Link to this heading">¶</a></h3>
+<p>A cycle after the L0 guesses, the big tables answer and the instructions themselves have arrived. This circuit works out where fetch should have gone and compares it with where it went. In all the circuits a trapezoid is a mux, a dashed line picks its input, and a small triangle marks a register:</p>
+<a class="reference internal image-reference" href="../_images/predict-circuit.svg"><img alt="the big tables check the L0's guess" src="../_images/predict-circuit.svg" style="width: 100%;" />
+</a>
+<ul class="simple">
+<li><p><strong>Target:</strong> the return stack for a return, the BTB for a branch it knows, or the PC plus the immediate for one it doesn’t.</p></li>
+<li><p><strong>Slot 0 goes first.</strong> If it is taken, slot 1 was never on the path. If neither is taken, the next group is at <code class="docutils literal notranslate"><span class="pre">pc</span> <span class="pre">+</span> <span class="pre">8</span></code>.</p></li>
+<li><p><strong>Two compares.</strong> One checks what the L0 guessed, the other the address fetch really asked for, since the L0 entry can change in between. If either is wrong, the right address goes into a register and fetch starts there in the next cycle.</p></li>
+</ul>
+</section>
+</section>
+<section id="the-fetch-target-queue">
+<h2>The Fetch Target Queue<a class="headerlink" href="#the-fetch-target-queue" title="Link to this heading">¶</a></h2>
+<p>A guess is made at fetch, checked in the ALU six cycles later, and learned from at commit, later still. Something has to remember it all that time: what was guessed, which table guessed it, and what the history and the return stack looked like just before.</p>
+<p>That is the FTQ’s job. I took the idea from BOOM, which keeps this kind of metadata (data about the prediction, not about the program) in a queue of its own.</p>
+<a class="reference internal image-reference" href="../_images/ftq.svg"><img alt="the life of one FTQ entry" src="../_images/ftq.svg" style="width: 100%;" />
+</a>
+<ol class="arabic simple">
+<li><p><strong>Fetch</strong> finds a branch or jump and takes the next of 16 entries. It writes down the guess and everything needed to undo it. The instruction only carries the entry’s number, 4 bits.</p></li>
+<li><p><strong>Execute</strong> knows what the branch really does. It uses the number to read the entry and compares. If the guess was wrong, the entry says how to put the history and the return stack back, and fetch restarts at the right PC.</p></li>
+<li><p><strong>Commit</strong> retires the branch. The entry has what the tables need to learn from the outcome, and then it is free again.</p></li>
+</ol>
+<p>Branches enter and retire in program order, so the FTQ is a simple queue: the oldest entry always leaves first. One entry is 117 bits:</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Field</p></th>
+<th class="head text-right"><p>Bits</p></th>
+<th class="head"><p>What it holds</p></th>
+<th class="head"><p>Used by</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>valid</p></td>
+<td class="text-right"><p>1</p></td>
+<td><p>the entry is in use</p></td>
+<td><p></p></td>
+</tr>
+<tr class="row-odd"><td><p>recovered</p></td>
+<td class="text-right"><p>1</p></td>
+<td><p>execute already fixed this wrong guess</p></td>
+<td><p>commit</p></td>
+</tr>
+<tr class="row-even"><td><p>PC</p></td>
+<td class="text-right"><p>32</p></td>
+<td><p>address of the branch</p></td>
+<td><p>commit</p></td>
+</tr>
+<tr class="row-odd"><td><p>BTB result</p></td>
+<td class="text-right"><p>36</p></td>
+<td><p>hit (1), target (32), type (2), which way (1)</p></td>
+<td><p>execute, commit</p></td>
+</tr>
+<tr class="row-even"><td><p>TAGE result</p></td>
+<td class="text-right"><p>36</p></td>
+<td><p>the next table</p></td>
+<td><p>commit</p></td>
+</tr>
+<tr class="row-odd"><td><p>history position</p></td>
+<td class="text-right"><p>6</p></td>
+<td><p>where the history stood just before this branch</p></td>
+<td><p>execute</p></td>
+</tr>
+<tr class="row-even"><td><p>RAS pointer</p></td>
+<td class="text-right"><p>5</p></td>
+<td><p>where the return stack stood just before this branch</p></td>
+<td><p>execute</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>TAGE result, 36 bits</p></th>
+<th class="head text-right"><p>Bits</p></th>
+<th class="head"><p>What it holds</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>lookup position</p></td>
+<td class="text-right"><p>6</p></td>
+<td><p>the history position the tables were read with</p></td>
+</tr>
+<tr class="row-odd"><td><p>provider</p></td>
+<td class="text-right"><p>3</p></td>
+<td><p>which table made the guess</p></td>
+</tr>
+<tr class="row-even"><td><p>guess, second guess</p></td>
+<td class="text-right"><p>1 + 1</p></td>
+<td><p>taken or not, from the best and the next best table</p></td>
+</tr>
+<tr class="row-odd"><td><p>base valid, base counter</p></td>
+<td class="text-right"><p>1 + 2</p></td>
+<td><p>what the base table said</p></td>
+</tr>
+<tr class="row-even"><td><p>provider counter</p></td>
+<td class="text-right"><p>3</p></td>
+<td><p>the counter of the table that made the guess</p></td>
+</tr>
+<tr class="row-odd"><td><p>tables valid, tables hit</p></td>
+<td class="text-right"><p>4 + 4</p></td>
+<td><p>one bit for each of the four tables</p></td>
+</tr>
+<tr class="row-even"><td><p>useful counters</p></td>
+<td class="text-right"><p>8</p></td>
+<td><p>2 bits for each of the four tables</p></td>
+</tr>
+<tr class="row-odd"><td><p>table to allocate</p></td>
+<td class="text-right"><p>3</p></td>
+<td><p>where to put a new entry if the guess was wrong</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Why a separate queue.</strong> Only branches and jumps need these 117 bits. In the ROB, all 32 entries would have to carry them, even for an <code class="docutils literal notranslate"><span class="pre">add</span></code>.</p>
+<p><strong>Why a position and not a copy.</strong> A copy of the history would be 96 bits per entry. The old history bits are still in a small RAM, so 6 bits that say where to look are enough.</p>
+<section id="who-wins">
+<h3>Who Wins<a class="headerlink" href="#who-wins" title="Link to this heading">¶</a></h3>
+<p>Several things can redirect fetch in the same cycle. The oldest cause wins:</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head text-right"><p>Priority</p></th>
+<th class="head"><p>Source</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td class="text-right"><p>1</p></td>
+<td><p>a trap, <code class="docutils literal notranslate"><span class="pre">MRET</span></code> or <code class="docutils literal notranslate"><span class="pre">FENCE.I</span></code></p></td>
+</tr>
+<tr class="row-odd"><td class="text-right"><p>2</p></td>
+<td><p>a wrong guess fixed at commit</p></td>
+</tr>
+<tr class="row-even"><td class="text-right"><p>3</p></td>
+<td><p>a wrong guess found by an ALU</p></td>
+</tr>
+<tr class="row-odd"><td class="text-right"><p>4</p></td>
+<td><p>the big tables correcting the L0</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+</section>
+</section>
+<section id="fetch">
+<h2>Fetch<a class="headerlink" href="#fetch" title="Link to this heading">¶</a></h2>
+<a class="reference internal image-reference" href="../_images/fetch-circuit.svg"><img alt="picking the next address and taking the instructions" src="../_images/fetch-circuit.svg" style="width: 100%;" />
+</a>
+<p><strong>The next address</strong> comes from one big mux. Its answer goes to the I-cache, the BTB, TAGE and the <code class="docutils literal notranslate"><span class="pre">pc</span></code> register at once. The L0 and the adder then read <code class="docutils literal notranslate"><span class="pre">pc</span></code> and have the following address ready in the same cycle, which is why the L0 has to be small.</p>
+<p><strong>The instructions</strong> come back a cycle later. If the check above found a wrong guess, the group waits one cycle in the hold register for its corrected prediction.</p>
+<p>Each request returns one 64-bit fetch group. <strong>Predecode</strong> takes a quick look at both instructions to find branches and jumps, which is enough to follow them and to give them an FTQ entry. The group then goes into the <strong>instruction buffer</strong>, which lets fetch keep going when decode is busy, and decode keep going when the cache is slow. It has 4 entries of 110 bits:</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Field</p></th>
+<th class="head text-right"><p>Bits</p></th>
+<th class="head"><p>What it holds</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p>PC</p></td>
+<td class="text-right"><p>32</p></td>
+<td><p>address of the group</p></td>
+</tr>
+<tr class="row-odd"><td><p>instructions</p></td>
+<td class="text-right"><p>64</p></td>
+<td><p>two of 32 bits</p></td>
+</tr>
+<tr class="row-even"><td><p>valid</p></td>
+<td class="text-right"><p>2</p></td>
+<td><p>which of the two are really on the path</p></td>
+</tr>
+<tr class="row-odd"><td><p>FTQ valid, FTQ ID</p></td>
+<td class="text-right"><p>2 + 8</p></td>
+<td><p>for each instruction: does it have an FTQ entry, and which</p></td>
+</tr>
+<tr class="row-even"><td><p>crack</p></td>
+<td class="text-right"><p>2</p></td>
+<td><p>for each instruction: is it a P instruction that becomes several ops</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p><strong>Why fetch doesn’t wait for the big tables.</strong> It sends the next request right away on the L0’s guess. If that turns out wrong a cycle later, it cancels the request and sends the right one, in the same cycle a design that waited would have sent its first.</p>
+</section>
+<section id="decode">
+<h2>Decode<a class="headerlink" href="#decode" title="Link to this heading">¶</a></h2>
+<p>Decode turns each 32-bit instruction into an <strong>op</strong>, the form it has inside the core: which unit runs it, which registers it uses, and its immediate. It also finds illegal instructions. Those still get a ROB entry, so their <a class="reference internal" href="isa.html#traps"><span class="std std-ref">trap</span></a> happens in order. A P instruction that writes a pair of registers is split (“cracked”) into two or three ops (<a class="reference internal" href="p-extension.html"><span class="std std-doc">P extension</span></a>).</p>
+<a class="reference internal image-reference" href="../_images/decode-circuit.svg"><img alt="two decode lanes, fusion and cracking" src="../_images/decode-circuit.svg" style="width: 100%;" />
+</a>
+<p>Decode also joins two common pairs into one op, which is called <strong>fusion</strong>:</p>
+<div class="table-wrapper colwidths-auto docutils container">
+<table class="docutils align-default">
+<thead>
+<tr class="row-odd"><th class="head"><p>Pair</p></th>
+<th class="head"><p>Becomes</p></th>
+</tr>
+</thead>
+<tbody>
+<tr class="row-even"><td><p><code class="docutils literal notranslate"><span class="pre">lui</span> <span class="pre">rd,</span> <span class="pre">u</span></code> then <code class="docutils literal notranslate"><span class="pre">addi</span> <span class="pre">rd,</span> <span class="pre">rd,</span> <span class="pre">i</span></code> (load a 32-bit constant)</p></td>
+<td><p>one op that writes the whole constant</p></td>
+</tr>
+<tr class="row-odd"><td><p><code class="docutils literal notranslate"><span class="pre">slli</span> <span class="pre">rd,</span> <span class="pre">rs,</span> <span class="pre">k</span></code> then <code class="docutils literal notranslate"><span class="pre">srli</span> <span class="pre">rd,</span> <span class="pre">rd,</span> <span class="pre">k</span></code> (clear the top bits)</p></td>
+<td><p>one AND with a mask</p></td>
+</tr>
+</tbody>
+</table>
+</div>
+<p>A joined pair takes one ROB entry and one ALU cycle, and still counts as two instructions. It measured +0.10% on CoreMark for 255 LUTs.</p>
+</section>
+<section id="limits">
+<h2>Limits<a class="headerlink" href="#limits" title="Link to this heading">¶</a></h2>
+<ul class="simple">
+<li><p>No compressed instructions.</p></li>
+<li><p>A jump through a register (<code class="docutils literal notranslate"><span class="pre">JALR</span></code>) that isn’t a return is guessed from its last target only.</p></li>
+<li><p>The L0 has one place for each group, so two hot branches can fight over it in a big program.</p></li>
+</ul>
+</section>
+</section>
+
+        </article>
+      </div>
+      <footer>
+        
+        <div class="related-pages">
+          <a class="next-page" href="backend.html">
+              <div class="page-info">
+                <div class="context">
+                  <span>Next</span>
+                </div>
+                <div class="title">Backend</div>
+              </div>
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+            </a>
+          <a class="prev-page" href="isa.html">
+              <svg class="furo-related-icon"><use href="#svg-arrow-right"></use></svg>
+              <div class="page-info">
+                <div class="context">
+                  <span>Previous</span>
+                </div>
+                
+                <div class="title">ISA and Traps</div>
+                
+              </div>
+            </a>
+        </div>
+        <div class="bottom-of-page">
+          <div class="left-details">
+            <div class="copyright">
+                Copyright &#169; 2026 Jason Huynh. All rights reserved.
+            </div>
+            Made with <a href="https://www.sphinx-doc.org/">Sphinx</a> and <a class="muted-link" href="https://pradyunsg.me">@pradyunsg</a>'s
+            
+            <a href="https://github.com/pradyunsg/furo">Furo</a>
+            
+          </div>
+          <div class="right-details">
+            
+          </div>
+        </div>
+        
+      </footer>
+    </div>
+    <aside class="toc-drawer">
+      
+      
+      <div class="toc-sticky toc-scroll">
+        <div class="toc-title-container">
+          <span class="toc-title">
+            On this page
+          </span>
+        </div>
+        <div class="toc-tree-container">
+          <div class="toc-tree">
+            <ul>
+<li><a class="reference internal" href="#">Frontend</a><ul>
+<li><a class="reference internal" href="#branch-prediction">Branch Prediction</a><ul>
+<li><a class="reference internal" href="#the-l0">The L0</a></li>
+<li><a class="reference internal" href="#the-btb-and-return-stack">The BTB and Return Stack</a></li>
+<li><a class="reference internal" href="#tage">TAGE</a></li>
+<li><a class="reference internal" href="#checking-the-guess">Checking the Guess</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#the-fetch-target-queue">The Fetch Target Queue</a><ul>
+<li><a class="reference internal" href="#who-wins">Who Wins</a></li>
+</ul>
+</li>
+<li><a class="reference internal" href="#fetch">Fetch</a></li>
+<li><a class="reference internal" href="#decode">Decode</a></li>
+<li><a class="reference internal" href="#limits">Limits</a></li>
+</ul>
+</li>
+</ul>
+
+          </div>
+        </div>
+      </div>
+      
+      
+    </aside>
+  </div>
+</div><script src="../_static/documentation_options.js?v=3b5cce75"></script>
+    <script src="../_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="../_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script src="../_static/scripts/furo.js?v=46bd48cc"></script>
+    </body>
+</html>

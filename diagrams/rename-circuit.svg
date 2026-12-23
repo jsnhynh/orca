@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1110 750" width="1110" height="750" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 z" fill="context-stroke" stroke="context-stroke"/></marker></defs>
+<rect width="1110" height="750" fill="#ffffff"/>
+<text x="30" y="40" font-size="22" font-weight="bold" fill="#000">Rename circuit</text>
+<path d="M160,120 L160.0,160.0" fill="none" stroke="#666666" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M52,120 L52.0,412.0 Q52,420 60.0,420.0 L80.0,420.0" fill="none" stroke="#666666" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M240,260 L320.0,260.0" fill="none" stroke="#d79b00" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M240,440 L320.0,440.0" fill="none" stroke="#9673a6" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M340,560 L340.0,548.0 Q340,540 340.0,532.0 L340.0,515.0" fill="none" stroke="#d79b00" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#a)"/>
+<path d="M280,100 L520.0,100.0" fill="none" stroke="#666666" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M540,120 L540.0,165.0" fill="none" stroke="#d6b656" stroke-width="1.3" stroke-dasharray="4,3" marker-end="url(#a)"/>
+<path d="M360,360 L400.0,360.0 Q408,360 408.0,352.0 L408.0,228.0 Q408,220 416.0,220.0 L520.0,220.0" fill="none" stroke="#d79b00" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M240,660 L452.0,660.0 Q460,660 460.0,652.0 L460.0,368.0 Q460,360 468.0,360.0 L520.0,360.0" fill="none" stroke="#666666" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M560,280 L680.0,280.0" fill="none" stroke="#d79b00" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M360,360 L400.0,360.0 Q408,360 408.0,368.0 L408.0,432.0 Q408,440 416.0,440.0 L454,440 A6,6 0 0 1 466,440 L680.0,440.0" fill="none" stroke="#d79b00" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M240,692 L752.0,692.0 Q760,692 760.0,684.0 L760.0,480.0" fill="none" stroke="#666666" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M840,280 L920.0,280.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M840,424 L872.0,424.0 Q880,424 880.0,416.0 L880.0,308.0 Q880,300 888.0,300.0 L920.0,300.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M840,452 L888.0,452.0 Q896,452 896.0,444.0 L896.0,428.0 Q896,420 904.0,420.0 L920.0,420.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M1000,320 L1000.0,400.0" fill="none" stroke="#666666" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="40" y="80" width="240" height="40" rx="6.0" fill="#ffffff" stroke="#666666" stroke-width="1"/>
+<text x="160.0" y="104" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">rd, rs1, rs2, rs3 of 2 ops</text>
+<rect x="80" y="160" width="160" height="160" rx="24.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<text x="160.0" y="184" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Speculative RAT</text>
+<rect x="80" y="200" width="160" height="40" rx="20" fill="#ffe6cc" stroke="#d79b00" stroke-width="1" opacity="0.7"/>
+<text x="160.0" y="223" font-size="9" text-anchor="middle" fill="#000">8 read ports, 2 write</text>
+<rect x="80" y="240" width="160" height="40" rx="20" fill="#ffe6cc" stroke="#d79b00" stroke-width="1" opacity="0.7"/>
+<text x="160.0" y="263" font-size="9" text-anchor="middle" fill="#000">RV32I name to register</text>
+<rect x="80" y="280" width="160" height="40" rx="20" fill="#ffe6cc" stroke="#d79b00" stroke-width="1" opacity="0.7"/>
+<text x="160.0" y="303" font-size="9" text-anchor="middle" fill="#000">newest op wins</text>
+<path d="M155,320 L160,310 L165,320 z" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<rect x="80" y="360" width="160" height="160" rx="24.0" fill="#e1d5e7" stroke="#9673a6" stroke-width="1"/>
+<text x="160.0" y="384" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Committed RAT</text>
+<rect x="80" y="400" width="160" height="40" rx="20" fill="#e1d5e7" stroke="#9673a6" stroke-width="1" opacity="0.7"/>
+<text x="160.0" y="423" font-size="9" text-anchor="middle" fill="#000">8 read ports, 2 write</text>
+<rect x="80" y="440" width="160" height="40" rx="20" fill="#e1d5e7" stroke="#9673a6" stroke-width="1" opacity="0.7"/>
+<text x="160.0" y="463" font-size="9" text-anchor="middle" fill="#000">RV32I name to register</text>
+<rect x="80" y="480" width="160" height="40" rx="20" fill="#e1d5e7" stroke="#9673a6" stroke-width="1" opacity="0.7"/>
+<text x="160.0" y="503" font-size="9" text-anchor="middle" fill="#000">retired ops only</text>
+<path d="M155,520 L160,510 L165,520 z" fill="#e1d5e7" stroke="#9673a6" stroke-width="1"/>
+<rect x="320" y="560" width="80" height="80" rx="12.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<text x="360.0" y="596" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Changed</text>
+<text x="360.0" y="612" font-size="10" text-anchor="middle" fill="#000">since flush</text>
+<rect x="80" y="560" width="160" height="160" rx="24.0" fill="#f5f5f5" stroke="#666666" stroke-width="1"/>
+<text x="160.0" y="584" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Free list</text>
+<rect x="80" y="600" width="160" height="40" rx="20" fill="#f5f5f5" stroke="#666666" stroke-width="1" opacity="0.7"/>
+<text x="160.0" y="623" font-size="9" text-anchor="middle" fill="#000">2 registers a cycle</text>
+<rect x="80" y="640" width="160" height="40" rx="20" fill="#f5f5f5" stroke="#666666" stroke-width="1" opacity="0.7"/>
+<text x="160.0" y="663" font-size="9" text-anchor="middle" fill="#000">head: give</text>
+<rect x="80" y="680" width="160" height="40" rx="20" fill="#f5f5f5" stroke="#666666" stroke-width="1" opacity="0.7"/>
+<text x="160.0" y="703" font-size="9" text-anchor="middle" fill="#000">tail: take back</text>
+<path d="M155,720 L160,710 L165,720 z" fill="#f5f5f5" stroke="#666666" stroke-width="1"/>
+<path d="M320,200 L360,210 L360,510 L320,520 z" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<text x="340.0" y="364" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">mux</text>
+<ellipse cx="540.0" cy="100.0" rx="20.0" ry="20.0" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="540.0" y="104" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">=</text>
+<path d="M520,160 L560,170 L560,390 L520,400 z" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<text x="540.0" y="284" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">mux</text>
+<rect x="680" y="240" width="160" height="80" rx="12.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="760.0" y="276" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Renamed op 1</text>
+<text x="760.0" y="292" font-size="10" text-anchor="middle" fill="#000">ps1, ps2, ps3, pdst</text>
+<rect x="680" y="400" width="160" height="80" rx="12.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="760.0" y="436" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Renamed op 0</text>
+<text x="760.0" y="452" font-size="10" text-anchor="middle" fill="#000">ps1, ps2, ps3, pdst</text>
+<rect x="920" y="240" width="160" height="80" rx="12.0" fill="#f5f5f5" stroke="#666666" stroke-width="1"/>
+<text x="1000.0" y="276" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Busy bits (64)</text>
+<text x="1000.0" y="292" font-size="10" text-anchor="middle" fill="#000">is the value written?</text>
+<path d="M995,320 L1000,310 L1005,320 z" fill="#f5f5f5" stroke="#666666" stroke-width="1"/>
+<rect x="920" y="400" width="160" height="40" rx="6.0" fill="#ffffff" stroke="#666666" stroke-width="1"/>
+<text x="1000.0" y="424" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">to dispatch</text>
+<text x="400" y="103" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">is op 1&#x27;s source op 0&#x27;s rd?</text>
+<text x="400" y="103" font-size="9" text-anchor="middle" fill="#666">is op 1&#x27;s source op 0&#x27;s rd?</text>
+<text x="460" y="223" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">old mapping</text>
+<text x="460" y="223" font-size="9" text-anchor="middle" fill="#666">old mapping</text>
+<text x="460" y="507" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">op 0&#x27;s new register</text>
+<text x="460" y="507" font-size="9" text-anchor="middle" fill="#666">op 0&#x27;s new register</text>
+<text x="620" y="283" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">sources</text>
+<text x="620" y="283" font-size="9" text-anchor="middle" fill="#666">sources</text>
+<text x="580" y="443" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">sources</text>
+<text x="580" y="443" font-size="9" text-anchor="middle" fill="#666">sources</text>
+<text x="600" y="695" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">new register for each rd</text>
+<text x="600" y="695" font-size="9" text-anchor="middle" fill="#666">new register for each rd</text>
+<text x="1000" y="363" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">ready bits</text>
+<text x="1000" y="363" font-size="9" text-anchor="middle" fill="#666">ready bits</text>
+</svg>

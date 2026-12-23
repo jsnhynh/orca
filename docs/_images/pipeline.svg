@@ -1,0 +1,234 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1510 630" width="1510" height="630" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 z" fill="context-stroke" stroke="context-stroke"/></marker></defs>
+<rect width="1510" height="630" fill="#ffffff"/>
+<text x="30" y="40" font-size="22" font-weight="bold" fill="#000">Pipeline: cycles from fetch to commit</text>
+<path d="M280,200 L320.0,200.0" fill="none" stroke="#d6b656" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M400,200 L440.0,200.0" fill="none" stroke="#d6b656" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M520,200 L560.0,200.0" fill="none" stroke="#d79b00" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M640,200 L680.0,200.0" fill="none" stroke="#d79b00" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M760,200 L800.0,200.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M880,200 L920.0,200.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M1000,200 L1040.0,200.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M1120,200 L1160.0,200.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M280,320 L320.0,320.0" fill="none" stroke="#d6b656" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M400,320 L440.0,320.0" fill="none" stroke="#d6b656" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M520,320 L560.0,320.0" fill="none" stroke="#d79b00" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M640,320 L680.0,320.0" fill="none" stroke="#d79b00" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M760,320 L800.0,320.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M880,320 L920.0,320.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M1000,320 L1040.0,320.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M1120,320 L1160.0,320.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M280,440 L320.0,440.0" fill="none" stroke="#d6b656" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M400,440 L440.0,440.0" fill="none" stroke="#d6b656" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M520,440 L560.0,440.0" fill="none" stroke="#d79b00" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M640,440 L680.0,440.0" fill="none" stroke="#d79b00" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M760,440 L800.0,440.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M880,440 L920.0,440.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M1000,440 L1040.0,440.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M1120,440 L1160.0,440.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M1240,440 L1280.0,440.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M1360,440 L1400.0,440.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M280,560 L320.0,560.0" fill="none" stroke="#d6b656" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M400,560 L440.0,560.0" fill="none" stroke="#d6b656" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M520,560 L560.0,560.0" fill="none" stroke="#d79b00" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M640,560 L680.0,560.0" fill="none" stroke="#d79b00" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M760,560 L800.0,560.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M880,560 L920.0,560.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M1000,560 L1040.0,560.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M1120,560 L1160.0,560.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M1240,560 L1280.0,560.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M1360,560 L1400.0,560.0" fill="none" stroke="#6c8ebf" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="200" y="160" width="80" height="80" rx="12.0" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="240.0" y="196" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">IMEM</text>
+<text x="240.0" y="212" font-size="10" text-anchor="middle" fill="#000">I-cache</text>
+<path d="M235,240 L240,230 L245,240 z" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<rect x="320" y="160" width="80" height="80" rx="12.0" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="360.0" y="196" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">IBUF</text>
+<text x="360.0" y="212" font-size="10" text-anchor="middle" fill="#000">predecode</text>
+<path d="M355,240 L360,230 L365,240 z" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<rect x="440" y="160" width="80" height="80" rx="12.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<text x="480.0" y="196" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">DECODE</text>
+<text x="480.0" y="212" font-size="10" text-anchor="middle" fill="#000">legal, imm</text>
+<path d="M475,240 L480,230 L485,240 z" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<rect x="560" y="160" width="80" height="80" rx="12.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<text x="600.0" y="196" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">RENAME</text>
+<text x="600.0" y="212" font-size="10" text-anchor="middle" fill="#000">+ dispatch</text>
+<path d="M595,240 L600,230 L605,240 z" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<rect x="680" y="160" width="80" height="80" rx="12.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="720.0" y="196" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">ISSUE</text>
+<text x="720.0" y="212" font-size="10" text-anchor="middle" fill="#000">scheduler</text>
+<path d="M715,240 L720,230 L725,240 z" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<rect x="800" y="160" width="80" height="80" rx="12.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="840.0" y="196" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">READ</text>
+<text x="840.0" y="212" font-size="10" text-anchor="middle" fill="#000">PRF, bypass</text>
+<path d="M835,240 L840,230 L845,240 z" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<rect x="920" y="160" width="80" height="80" rx="12.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="960.0" y="196" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">ALU</text>
+<text x="960.0" y="212" font-size="10" text-anchor="middle" fill="#000">execute</text>
+<path d="M955,240 L960,230 L965,240 z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<rect x="1040" y="160" width="80" height="80" rx="12.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="1080.0" y="196" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">WB</text>
+<text x="1080.0" y="212" font-size="10" text-anchor="middle" fill="#000">CDB</text>
+<path d="M1075,240 L1080,230 L1085,240 z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<rect x="1160" y="160" width="80" height="80" rx="12.0" fill="#e1d5e7" stroke="#9673a6" stroke-width="1"/>
+<text x="1200.0" y="196" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">COMMIT</text>
+<text x="1200.0" y="212" font-size="10" text-anchor="middle" fill="#000">ROB head</text>
+<path d="M1195,240 L1200,230 L1205,240 z" fill="#e1d5e7" stroke="#9673a6" stroke-width="1"/>
+<rect x="200" y="280" width="80" height="80" rx="12.0" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="240.0" y="316" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">IMEM</text>
+<text x="240.0" y="332" font-size="10" text-anchor="middle" fill="#000">I-cache</text>
+<path d="M235,360 L240,350 L245,360 z" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<rect x="320" y="280" width="80" height="80" rx="12.0" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="360.0" y="316" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">IBUF</text>
+<text x="360.0" y="332" font-size="10" text-anchor="middle" fill="#000">predecode</text>
+<path d="M355,360 L360,350 L365,360 z" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<rect x="440" y="280" width="80" height="80" rx="12.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<text x="480.0" y="316" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">DECODE</text>
+<text x="480.0" y="332" font-size="10" text-anchor="middle" fill="#000">legal, imm</text>
+<path d="M475,360 L480,350 L485,360 z" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<rect x="560" y="280" width="80" height="80" rx="12.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<text x="600.0" y="316" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">RENAME</text>
+<text x="600.0" y="332" font-size="10" text-anchor="middle" fill="#000">+ dispatch</text>
+<path d="M595,360 L600,350 L605,360 z" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<rect x="680" y="280" width="80" height="80" rx="12.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="720.0" y="316" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">ISSUE</text>
+<text x="720.0" y="332" font-size="10" text-anchor="middle" fill="#000">scheduler</text>
+<path d="M715,360 L720,350 L725,360 z" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<rect x="800" y="280" width="80" height="80" rx="12.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="840.0" y="316" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">READ</text>
+<text x="840.0" y="332" font-size="10" text-anchor="middle" fill="#000">PRF, bypass</text>
+<path d="M835,360 L840,350 L845,360 z" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<rect x="920" y="280" width="80" height="80" rx="12.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="960.0" y="316" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">ALU</text>
+<text x="960.0" y="332" font-size="10" text-anchor="middle" fill="#000">resolve</text>
+<path d="M955,360 L960,350 L965,360 z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<rect x="1040" y="280" width="80" height="80" rx="12.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="1080.0" y="316" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">WB</text>
+<text x="1080.0" y="332" font-size="10" text-anchor="middle" fill="#000">CDB</text>
+<path d="M1075,360 L1080,350 L1085,360 z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<rect x="1160" y="280" width="80" height="80" rx="12.0" fill="#e1d5e7" stroke="#9673a6" stroke-width="1"/>
+<text x="1200.0" y="316" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">COMMIT</text>
+<text x="1200.0" y="332" font-size="10" text-anchor="middle" fill="#000">ROB head</text>
+<path d="M1195,360 L1200,350 L1205,360 z" fill="#e1d5e7" stroke="#9673a6" stroke-width="1"/>
+<rect x="200" y="400" width="80" height="80" rx="12.0" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="240.0" y="436" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">IMEM</text>
+<text x="240.0" y="452" font-size="10" text-anchor="middle" fill="#000">I-cache</text>
+<path d="M235,480 L240,470 L245,480 z" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<rect x="320" y="400" width="80" height="80" rx="12.0" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="360.0" y="436" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">IBUF</text>
+<text x="360.0" y="452" font-size="10" text-anchor="middle" fill="#000">predecode</text>
+<path d="M355,480 L360,470 L365,480 z" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<rect x="440" y="400" width="80" height="80" rx="12.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<text x="480.0" y="436" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">DECODE</text>
+<text x="480.0" y="452" font-size="10" text-anchor="middle" fill="#000">legal, imm</text>
+<path d="M475,480 L480,470 L485,480 z" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<rect x="560" y="400" width="80" height="80" rx="12.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<text x="600.0" y="436" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">RENAME</text>
+<text x="600.0" y="452" font-size="10" text-anchor="middle" fill="#000">+ dispatch</text>
+<path d="M595,480 L600,470 L605,480 z" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<rect x="680" y="400" width="80" height="80" rx="12.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="720.0" y="436" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">ISSUE</text>
+<text x="720.0" y="452" font-size="10" text-anchor="middle" fill="#000">scheduler</text>
+<path d="M715,480 L720,470 L725,480 z" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<rect x="800" y="400" width="80" height="80" rx="12.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="840.0" y="436" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">READ</text>
+<text x="840.0" y="452" font-size="10" text-anchor="middle" fill="#000">PRF, bypass</text>
+<path d="M835,480 L840,470 L845,480 z" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<rect x="920" y="400" width="80" height="80" rx="12.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="960.0" y="436" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">MDPU 1</text>
+<text x="960.0" y="452" font-size="10" text-anchor="middle" fill="#000">operands</text>
+<path d="M955,480 L960,470 L965,480 z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<rect x="1040" y="400" width="80" height="80" rx="12.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="1080.0" y="436" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">MDPU 2</text>
+<text x="1080.0" y="452" font-size="10" text-anchor="middle" fill="#000">partials</text>
+<path d="M1075,480 L1080,470 L1085,480 z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<rect x="1160" y="400" width="80" height="80" rx="12.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="1200.0" y="436" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">MDPU 3</text>
+<text x="1200.0" y="452" font-size="10" text-anchor="middle" fill="#000">combine</text>
+<path d="M1195,480 L1200,470 L1205,480 z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<rect x="1280" y="400" width="80" height="80" rx="12.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="1320.0" y="436" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">WB</text>
+<text x="1320.0" y="452" font-size="10" text-anchor="middle" fill="#000">CDB</text>
+<path d="M1315,480 L1320,470 L1325,480 z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<rect x="1400" y="400" width="80" height="80" rx="12.0" fill="#e1d5e7" stroke="#9673a6" stroke-width="1"/>
+<text x="1440.0" y="436" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">COMMIT</text>
+<text x="1440.0" y="452" font-size="10" text-anchor="middle" fill="#000">ROB head</text>
+<path d="M1435,480 L1440,470 L1445,480 z" fill="#e1d5e7" stroke="#9673a6" stroke-width="1"/>
+<rect x="200" y="520" width="80" height="80" rx="12.0" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="240.0" y="556" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">IMEM</text>
+<text x="240.0" y="572" font-size="10" text-anchor="middle" fill="#000">I-cache</text>
+<path d="M235,600 L240,590 L245,600 z" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<rect x="320" y="520" width="80" height="80" rx="12.0" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="360.0" y="556" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">IBUF</text>
+<text x="360.0" y="572" font-size="10" text-anchor="middle" fill="#000">predecode</text>
+<path d="M355,600 L360,590 L365,600 z" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<rect x="440" y="520" width="80" height="80" rx="12.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<text x="480.0" y="556" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">DECODE</text>
+<text x="480.0" y="572" font-size="10" text-anchor="middle" fill="#000">legal, imm</text>
+<path d="M475,600 L480,590 L485,600 z" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<rect x="560" y="520" width="80" height="80" rx="12.0" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<text x="600.0" y="556" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">RENAME</text>
+<text x="600.0" y="572" font-size="10" text-anchor="middle" fill="#000">+ dispatch</text>
+<path d="M595,600 L600,590 L605,600 z" fill="#ffe6cc" stroke="#d79b00" stroke-width="1"/>
+<rect x="680" y="520" width="80" height="80" rx="12.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="720.0" y="556" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">ISSUE</text>
+<text x="720.0" y="572" font-size="10" text-anchor="middle" fill="#000">scheduler</text>
+<path d="M715,600 L720,590 L725,600 z" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<rect x="800" y="520" width="80" height="80" rx="12.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="840.0" y="556" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">READ</text>
+<text x="840.0" y="572" font-size="10" text-anchor="middle" fill="#000">PRF, bypass</text>
+<path d="M835,600 L840,590 L845,600 z" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<rect x="920" y="520" width="80" height="80" rx="12.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="960.0" y="556" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">AGU</text>
+<text x="960.0" y="572" font-size="10" text-anchor="middle" fill="#000">address</text>
+<path d="M955,600 L960,590 L965,600 z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<rect x="1040" y="520" width="80" height="80" rx="12.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="1080.0" y="556" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">LSQ</text>
+<text x="1080.0" y="572" font-size="10" text-anchor="middle" fill="#000">alias check</text>
+<path d="M1075,600 L1080,590 L1085,600 z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<rect x="1160" y="520" width="80" height="80" rx="12.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="1200.0" y="556" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">DMEM</text>
+<text x="1200.0" y="572" font-size="10" text-anchor="middle" fill="#000">D-cache</text>
+<path d="M1195,600 L1200,590 L1205,600 z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<rect x="1280" y="520" width="80" height="80" rx="12.0" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<text x="1320.0" y="556" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">WB</text>
+<text x="1320.0" y="572" font-size="10" text-anchor="middle" fill="#000">CDB</text>
+<path d="M1315,600 L1320,590 L1325,600 z" fill="#dae8fc" stroke="#6c8ebf" stroke-width="1"/>
+<rect x="1400" y="520" width="80" height="80" rx="12.0" fill="#e1d5e7" stroke="#9673a6" stroke-width="1"/>
+<text x="1440.0" y="556" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">COMMIT</text>
+<text x="1440.0" y="572" font-size="10" text-anchor="middle" fill="#000">ROB head</text>
+<path d="M1435,600 L1440,590 L1445,600 z" fill="#e1d5e7" stroke="#9673a6" stroke-width="1"/>
+<text x="240" y="64.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#000">1</text>
+<text x="360" y="64.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#000">2</text>
+<text x="480" y="64.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#000">3</text>
+<text x="600" y="64.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#000">4</text>
+<text x="720" y="64.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#000">5</text>
+<text x="840" y="64.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#000">6</text>
+<text x="960" y="64.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#000">7</text>
+<text x="1080" y="64.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#000">8</text>
+<text x="1200" y="64.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#000">9</text>
+<text x="1320" y="64.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#000">10</text>
+<text x="1440" y="64.0" font-size="11" text-anchor="middle" font-weight="bold" fill="#000">11</text>
+<text x="300.0" y="92.0" font-size="9" text-anchor="middle" fill="#000">imem_rec_packet</text>
+<text x="420.0" y="110.0" font-size="9" text-anchor="middle" fill="#000">insts</text>
+<text x="540.0" y="92.0" font-size="9" text-anchor="middle" fill="#000">decoded_insts</text>
+<text x="660.0" y="110.0" font-size="9" text-anchor="middle" fill="#000">rs_issue_ports</text>
+<text x="780.0" y="92.0" font-size="9" text-anchor="middle" fill="#000">port uops</text>
+<text x="900.0" y="110.0" font-size="9" text-anchor="middle" fill="#000">fu_packets</text>
+<text x="20.0" y="196.0" font-size="13" text-anchor="start" font-weight="bold" fill="#000">ALU</text>
+<text x="20.0" y="220.0" font-size="9" text-anchor="start" fill="#000">9 cycles</text>
+<text x="1020.0" y="152.0" font-size="9" text-anchor="middle" fill="#000">fu_results</text>
+<text x="1140.0" y="152.0" font-size="9" text-anchor="middle" fill="#000">cdb_ports</text>
+<text x="20.0" y="316.0" font-size="13" text-anchor="start" font-weight="bold" fill="#000">Branch, jump</text>
+<text x="20.0" y="340.0" font-size="9" text-anchor="start" fill="#000">9 cycles, redirect at execute</text>
+<text x="1020.0" y="272.0" font-size="9" text-anchor="middle" fill="#000">fu_results</text>
+<text x="1140.0" y="272.0" font-size="9" text-anchor="middle" fill="#000">cdb_ports</text>
+<text x="20.0" y="436.0" font-size="13" text-anchor="start" font-weight="bold" fill="#000">MUL, P</text>
+<text x="20.0" y="460.0" font-size="9" text-anchor="start" fill="#000">4 cycles from read to result</text>
+<text x="1260.0" y="392.0" font-size="9" text-anchor="middle" fill="#000">fu_results</text>
+<text x="1380.0" y="392.0" font-size="9" text-anchor="middle" fill="#000">cdb_ports</text>
+<text x="20.0" y="556.0" font-size="13" text-anchor="start" font-weight="bold" fill="#000">Load, store</text>
+<text x="20.0" y="580.0" font-size="9" text-anchor="start" fill="#000">AGU, then the LSQ</text>
+<text x="1260.0" y="512.0" font-size="9" text-anchor="middle" fill="#000">fu_results</text>
+<text x="1380.0" y="512.0" font-size="9" text-anchor="middle" fill="#000">cdb_ports</text>
+</svg>

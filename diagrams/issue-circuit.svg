@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1110 630" width="1110" height="630" font-family="Helvetica, Arial, sans-serif">
+<defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto-start-reverse" markerUnits="userSpaceOnUse"><path d="M0,0 L8,4 L0,8 z" fill="context-stroke" stroke="context-stroke"/></marker></defs>
+<rect width="1110" height="630" fill="#ffffff"/>
+<text x="30" y="40" font-size="22" font-weight="bold" fill="#000">Issue circuit: wake up, then pick</text>
+<rect x="280" y="80" width="520" height="400" rx="18" fill="#d5e8d4" stroke="#82b366" opacity="0.6"/>
+<path d="M240,140 L400.0,140.0" fill="none" stroke="#666666" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M240,220 L400.0,220.0" fill="none" stroke="#666666" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M240,300 L400.0,300.0" fill="none" stroke="#666666" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M344,360 L344.0,188.0 Q344,180 352.0,180.0 L412.0,180.0 Q420,180 420.0,172.0 L420.0,160.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M344,360 L344.0,268.0 Q344,260 352.0,260.0 L412.0,260.0 Q420,260 420.0,252.0 L420.0,240.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M344,360 L344.0,348.0 Q344,340 352.0,340.0 L412.0,340.0 Q420,340 420.0,332.0 L420.0,320.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M440,140 L536.0,140.0 Q544,140 544.0,148.0 L544.0,160.0" fill="none" stroke="#d6b656" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M440,220 L520.0,220.0" fill="none" stroke="#d6b656" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M440,300 L536.0,300.0 Q544,300 544.0,292.0 L544.0,240.0" fill="none" stroke="#d6b656" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M480,384 L572.0,384.0 Q580,384 580.0,376.0 L580.0,240.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M600,220 L720.0,220.0" fill="none" stroke="#d6b656" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M480,404 L732.0,404.0 Q740,404 740.0,396.0 L740.0,240.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M760,220 L880.0,220.0" fill="none" stroke="#d6b656" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M960,160 L960.0,200.0" fill="none" stroke="#666666" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M960,280 L960.0,320.0" fill="none" stroke="#d6b656" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M480,424 L832.0,424.0 Q840,424 840.0,416.0 L840.0,368.0 Q840,360 848.0,360.0 L880.0,360.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<path d="M960,400 L960.0,440.0" fill="none" stroke="#82b366" stroke-width="1.3" marker-end="url(#a)"/>
+<rect x="40" y="120" width="200" height="40" rx="6.0" fill="#ffffff" stroke="#666666" stroke-width="1"/>
+<text x="140.0" y="144" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">6 units: result on the bus</text>
+<rect x="40" y="200" width="200" height="40" rx="6.0" fill="#ffffff" stroke="#666666" stroke-width="1"/>
+<text x="140.0" y="224" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">2 ALU ops: done next</text>
+<rect x="40" y="280" width="200" height="40" rx="6.0" fill="#ffffff" stroke="#666666" stroke-width="1"/>
+<text x="140.0" y="304" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">1 load: probably a hit</text>
+<ellipse cx="420.0" cy="140.0" rx="20.0" ry="20.0" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="420.0" y="144" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">=</text>
+<ellipse cx="420.0" cy="220.0" rx="20.0" ry="20.0" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="420.0" y="224" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">=</text>
+<ellipse cx="420.0" cy="300.0" rx="20.0" ry="20.0" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="420.0" y="304" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">=</text>
+<rect x="320" y="360" width="160" height="80" rx="12.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="400.0" y="389" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Entry</text>
+<text x="400.0" y="404" font-size="10" text-anchor="middle" fill="#000">ps1, ps2, ps3, ready bits</text>
+<text x="400.0" y="419" font-size="10" text-anchor="middle" fill="#000">class, ROB ID</text>
+<path d="M395,440 L400,430 L405,440 z" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<rect x="520" y="160" width="80" height="80" rx="12.0" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="560.0" y="196" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">OR</text>
+<text x="560.0" y="212" font-size="10" text-anchor="middle" fill="#000">ready?</text>
+<ellipse cx="740.0" cy="220.0" rx="20.0" ry="20.0" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="740.0" y="224" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">&amp;</text>
+<rect x="880" y="80" width="160" height="80" rx="12.0" fill="#f5f5f5" stroke="#666666" stroke-width="1"/>
+<text x="960.0" y="109" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Age matrix</text>
+<text x="960.0" y="124" font-size="10" text-anchor="middle" fill="#000">1 bit for each pair:</text>
+<text x="960.0" y="139" font-size="10" text-anchor="middle" fill="#000">which one is older</text>
+<path d="M955,160 L960,150 L965,160 z" fill="#f5f5f5" stroke="#666666" stroke-width="1"/>
+<rect x="880" y="200" width="160" height="80" rx="12.0" fill="#fff2cc" stroke="#d6b656" stroke-width="1"/>
+<text x="960.0" y="229" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Pick for each port</text>
+<text x="960.0" y="244" font-size="10" text-anchor="middle" fill="#000">ready, and no older</text>
+<text x="960.0" y="259" font-size="10" text-anchor="middle" fill="#000">ready entry</text>
+<rect x="880" y="320" width="160" height="80" rx="12.0" fill="#d5e8d4" stroke="#82b366" stroke-width="1"/>
+<text x="960.0" y="349" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">Read the winners</text>
+<text x="960.0" y="364" font-size="10" text-anchor="middle" fill="#000">AND each entry with its</text>
+<text x="960.0" y="379" font-size="10" text-anchor="middle" fill="#000">pick bit, OR them all</text>
+<rect x="840" y="440" width="240" height="40" rx="6.0" fill="#ffffff" stroke="#666666" stroke-width="1"/>
+<text x="960.0" y="464" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">port 0: oldest ALU op</text>
+<rect x="840" y="480" width="240" height="40" rx="6.0" fill="#ffffff" stroke="#666666" stroke-width="1"/>
+<text x="960.0" y="504" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">port 1: 2nd oldest ALU op</text>
+<rect x="840" y="520" width="240" height="40" rx="6.0" fill="#ffffff" stroke="#666666" stroke-width="1"/>
+<text x="960.0" y="544" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">port 2: oldest load, store, CSR</text>
+<rect x="840" y="560" width="240" height="40" rx="6.0" fill="#ffffff" stroke="#666666" stroke-width="1"/>
+<text x="960.0" y="584" font-size="11" font-weight="bold" text-anchor="middle" fill="#000">port 3: oldest MDPU op</text>
+<text x="384" y="343" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">ps1, ps2</text>
+<text x="384" y="343" font-size="9" text-anchor="middle" fill="#666">ps1, ps2</text>
+<text x="580" y="343" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">ready already</text>
+<text x="580" y="343" font-size="9" text-anchor="middle" fill="#666">ready already</text>
+<text x="668" y="407" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">valid, class</text>
+<text x="668" y="407" font-size="9" text-anchor="middle" fill="#666">valid, class</text>
+<text x="832" y="223" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">ready</text>
+<text x="832" y="223" font-size="9" text-anchor="middle" fill="#666">ready</text>
+<text x="668" y="427" font-size="9" text-anchor="middle" fill="#fff" stroke="#fff" stroke-width="4">all 12 entries</text>
+<text x="668" y="427" font-size="9" text-anchor="middle" fill="#666">all 12 entries</text>
+<text x="540.0" y="98" font-size="12" font-weight="bold" text-anchor="middle" fill="#333">One of 12 entries</text>
+</svg>

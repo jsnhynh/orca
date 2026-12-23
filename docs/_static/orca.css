@@ -1,0 +1,4 @@
+table.docutils td, table.docutils th { vertical-align: top; }
+.content img { max-width: 100%; height: auto; }
+.video { display: block; width: 100%; max-width: 640px; height: auto; margin: 0 auto; border-radius: 8px; background: #000; }
+.sidebar-brand-text { font-size: 1.5rem; margin: 0; }
